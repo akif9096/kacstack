@@ -1,0 +1,16 @@
+# Do NOT publish the raw candidate dataset (assignment rule)
+data/messages.csv
+data/mandatory_demo_ids.csv
+
+# Generated outputs (regenerable via `python src/pipeline.py`)
+output/*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/

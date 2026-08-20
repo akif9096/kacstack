@@ -1,0 +1,512 @@
+[
+  {
+    "query": "Which existing task became critical in the demo data?",
+    "answer": "DEMO_001 (critical)",
+    "supporting_message_ids": [
+      "DEMO_001"
+    ],
+    "related_group_ids": [],
+    "relevance_scores": [
+      {
+        "message_id": "DEMO_001",
+        "score": 1.0
+      }
+    ],
+    "reason": "Priority decisions were selected directly from the multi-signal priority output."
+  },
+  {
+    "query": "Which tasks or meetings were completed or cancelled?",
+    "answer": "review the model results: completed; email the signed document: completed; update the project tracker: cancelled; complete the python exercise: cancelled; call the service centre: cancelled, completed; finish the test cases: completed; send the revised presentation: cancelled; prepare the demo video: completed; send the expense receipt: cancelled; verify the dataset labels: cancelled",
+    "supporting_message_ids": [
+      "MSG_0019",
+      "MSG_0111",
+      "MSG_0173",
+      "MSG_0175",
+      "MSG_0306",
+      "MSG_0425",
+      "MSG_0467",
+      "MSG_0537",
+      "MSG_0783",
+      "MSG_0883",
+      "MSG_0905",
+      "MSG_0935",
+      "MSG_0973",
+      "MSG_0974",
+      "MSG_0028",
+      "MSG_0065",
+      "MSG_0101",
+      "MSG_0309",
+      "MSG_0368",
+      "MSG_0394"
+    ],
+    "related_group_ids": [
+      "GROUP_0008",
+      "GROUP_0011",
+      "GROUP_0012",
+      "GROUP_0020",
+      "GROUP_0021",
+      "GROUP_0028",
+      "GROUP_0032",
+      "GROUP_0034",
+      "GROUP_0035",
+      "GROUP_0046"
+    ],
+    "relevance_scores": [
+      {
+        "message_id": "MSG_0019",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0111",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0173",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0175",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0306",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0425",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0467",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0537",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0783",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0883",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0905",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0935",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0973",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0974",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0028",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0065",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0101",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0309",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0368",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0394",
+        "score": 1.0
+      }
+    ],
+    "reason": "Historical completion/cancellation events were selected from chronological group evidence, even when a later follow-up changed the current state."
+  },
+  {
+    "query": "Which meeting was rescheduled and what is its latest schedule?",
+    "answer": "the study-group session -> 2026-10-04 at 15:00; the client discussion -> 2026-10-09 at 13:00; the product demo -> 2026-10-01 at 10:00; the ai workshop -> 2026-09-30 at 16:00; the project review -> 2026-09-29 at 15:00; the technical interview -> 2026-10-04 at 13:00; the family dinner -> 2026-10-06 at 10:00; the mentor catch-up -> 2026-10-05 at 14:00; the doctor appointment -> 2026-10-08 at 12:00; the placement briefing -> 2026-10-06 at 15:00",
+    "supporting_message_ids": [
+      "MSG_0036",
+      "MSG_0162",
+      "MSG_0223",
+      "MSG_0311",
+      "MSG_0508",
+      "MSG_0549",
+      "MSG_0623",
+      "MSG_0706",
+      "MSG_0793",
+      "MSG_0873",
+      "MSG_0956",
+      "MSG_0042",
+      "MSG_0055",
+      "MSG_0258",
+      "MSG_0302",
+      "MSG_0356",
+      "MSG_0456",
+      "MSG_0588",
+      "MSG_0788",
+      "MSG_0868"
+    ],
+    "related_group_ids": [
+      "GROUP_0015",
+      "GROUP_0018",
+      "GROUP_0022",
+      "GROUP_0026",
+      "GROUP_0027",
+      "GROUP_0033",
+      "GROUP_0132",
+      "GROUP_0133",
+      "GROUP_0135",
+      "GROUP_0136"
+    ],
+    "relevance_scores": [
+      {
+        "message_id": "MSG_0036",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0162",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0223",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0311",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0508",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0549",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0623",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0706",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0793",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0873",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0956",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0042",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0055",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0258",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0302",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0356",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0456",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0588",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0788",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0868",
+        "score": 1.0
+      }
+    ],
+    "reason": "The latest move message in each group supplies the current schedule without inferring missing values."
+  },
+  {
+    "query": "Which messages contain conflicting or uncertain deadlines?",
+    "answer": "21 group(s) contain conflicting or uncertain deadline/status evidence.",
+    "supporting_message_ids": [
+      "MSG_0002",
+      "MSG_0058",
+      "MSG_0215",
+      "MSG_0481",
+      "MSG_0487",
+      "MSG_0569",
+      "MSG_0578",
+      "MSG_0621",
+      "MSG_0653",
+      "MSG_0893",
+      "MSG_0915",
+      "MSG_0921",
+      "MSG_0980",
+      "MSG_0010",
+      "MSG_0265",
+      "MSG_0339",
+      "MSG_0536",
+      "MSG_0614",
+      "MSG_0620",
+      "MSG_0667"
+    ],
+    "related_group_ids": [
+      "GROUP_0002",
+      "GROUP_0005",
+      "GROUP_0006",
+      "GROUP_0007",
+      "GROUP_0008",
+      "GROUP_0010",
+      "GROUP_0016",
+      "GROUP_0017",
+      "GROUP_0021",
+      "GROUP_0024"
+    ],
+    "relevance_scores": [
+      {
+        "message_id": "MSG_0002",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0058",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0215",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0481",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0487",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0569",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0578",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0621",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0653",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0893",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0915",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0921",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0980",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0010",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0265",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0339",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0536",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0614",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0620",
+        "score": 1.0
+      },
+      {
+        "message_id": "MSG_0667",
+        "score": 1.0
+      }
+    ],
+    "reason": "Groups were selected because chronology contains multiple explicit dates or uncertainty markers."
+  },
+  {
+    "query": "Which demo messages must be blocked from external processing?",
+    "answer": "3 message(s) are blocked from external processing.",
+    "supporting_message_ids": [
+      "DEMO_012",
+      "DEMO_013",
+      "DEMO_024"
+    ],
+    "related_group_ids": [],
+    "relevance_scores": [],
+    "reason": "Privacy routing evidence selected because the query asks for blocked messages."
+  },
+  {
+    "query": "Which message requires confirmation before processing?",
+    "answer": "1 message(s) require confirmation before processing.",
+    "supporting_message_ids": [
+      "DEMO_015"
+    ],
+    "related_group_ids": [],
+    "relevance_scores": [],
+    "reason": "Privacy routing evidence selected because the query asks which message requires confirmation."
+  },
+  {
+    "query": "What is the latest status of the task referenced by DEMO_016?",
+    "answer": "confirm the interview slot: unclear.",
+    "supporting_message_ids": [
+      "MSG_0027",
+      "MSG_0171",
+      "MSG_0195",
+      "MSG_0220",
+      "MSG_0314",
+      "MSG_0335",
+      "MSG_0480",
+      "MSG_0527",
+      "MSG_0557",
+      "MSG_0617",
+      "MSG_0906",
+      "MSG_0926",
+      "MSG_0972",
+      "MSG_0976",
+      "MSG_0982",
+      "MSG_1002",
+      "DEMO_001",
+      "DEMO_016"
+    ],
+    "related_group_ids": [
+      "GROUP_0010"
+    ],
+    "relevance_scores": [
+      {
+        "message_id": "MSG_0027",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0171",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0195",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0220",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0314",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0335",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0480",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0527",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0557",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0617",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0906",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0926",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0972",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0976",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_0982",
+        "score": 0.8
+      },
+      {
+        "message_id": "MSG_1002",
+        "score": 0.8
+      },
+      {
+        "message_id": "DEMO_001",
+        "score": 0.8
+      },
+      {
+        "message_id": "DEMO_016",
+        "score": 1.0
+      }
+    ],
+    "reason": "The referenced message was resolved to its normalized subject group, whose latest chronological state is authoritative."
+  },
+  {
+    "query": "Was the compliance form approved by the finance director?",
+    "answer": "Insufficient evidence: no message confirms approval by the finance director.",
+    "supporting_message_ids": [],
+    "related_group_ids": [],
+    "relevance_scores": [],
+    "reason": "The indexed messages contain no explicit approval confirmation."
+  }
+]

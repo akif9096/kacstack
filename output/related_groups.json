@@ -1,0 +1,2477 @@
+[
+  {
+    "group_id": "GROUP_0001",
+    "title": "message msg_0001",
+    "related_message_ids": [
+      "MSG_0001"
+    ],
+    "related_item_ids": [
+      "EVENT_0001"
+    ],
+    "summary": "1 chronological messages concern message msg_0001. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-19",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0002",
+    "title": "review the privacy checklist",
+    "related_message_ids": [
+      "MSG_0002",
+      "MSG_0058",
+      "MSG_0215",
+      "MSG_0481",
+      "MSG_0487",
+      "MSG_0569",
+      "MSG_0578",
+      "MSG_0621",
+      "MSG_0653",
+      "MSG_0893",
+      "MSG_0915",
+      "MSG_0921",
+      "MSG_0980"
+    ],
+    "related_item_ids": [
+      "TASK_0002"
+    ],
+    "summary": "13 chronological messages concern review the privacy checklist. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-30",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0003",
+    "title": "message msg_0003",
+    "related_message_ids": [
+      "MSG_0003"
+    ],
+    "related_item_ids": [
+      "EVENT_0003"
+    ],
+    "summary": "1 chronological messages concern message msg_0003. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-16",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0004",
+    "title": "reply to the client email",
+    "related_message_ids": [
+      "MSG_0007",
+      "MSG_0287",
+      "MSG_0301",
+      "MSG_0365",
+      "MSG_0366",
+      "MSG_0418",
+      "MSG_0451",
+      "MSG_0779",
+      "MSG_0784",
+      "MSG_0853",
+      "MSG_0902",
+      "MSG_0994",
+      "MSG_0997",
+      "MSG_1009",
+      "MSG_1012"
+    ],
+    "related_item_ids": [
+      "TASK_0004"
+    ],
+    "summary": "15 chronological messages concern reply to the client email. Latest state: in progress. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "in progress",
+    "latest_deadline": "2026-09-10",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0005",
+    "title": "pay the electricity bill",
+    "related_message_ids": [
+      "MSG_0010",
+      "MSG_0265",
+      "MSG_0339",
+      "MSG_0536",
+      "MSG_0614",
+      "MSG_0620",
+      "MSG_0667",
+      "MSG_0743",
+      "MSG_0754",
+      "MSG_0809",
+      "MSG_0903",
+      "MSG_0923",
+      "MSG_0990"
+    ],
+    "related_item_ids": [
+      "TASK_0005"
+    ],
+    "summary": "13 chronological messages concern pay the electricity bill. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-28",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0006",
+    "title": "the internship orientation",
+    "related_message_ids": [
+      "MSG_0011",
+      "MSG_0034",
+      "MSG_0222",
+      "MSG_0255",
+      "MSG_0378",
+      "MSG_0430",
+      "MSG_0660",
+      "MSG_0683",
+      "MSG_0841",
+      "MSG_0847",
+      "MSG_0953",
+      "MSG_0955",
+      "DEMO_007",
+      "DEMO_017"
+    ],
+    "related_item_ids": [
+      "EVENT_0006"
+    ],
+    "summary": "14 chronological messages concern the internship orientation. Latest state: unclear. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "unclear",
+    "latest_deadline": "2026-10-07",
+    "confidence": 0.76
+  },
+  {
+    "group_id": "GROUP_0007",
+    "title": "renew the library book",
+    "related_message_ids": [
+      "MSG_0017",
+      "MSG_0063",
+      "MSG_0072",
+      "MSG_0083",
+      "MSG_0178",
+      "MSG_0232",
+      "MSG_0515",
+      "MSG_0553",
+      "MSG_0638",
+      "MSG_0740",
+      "MSG_0917",
+      "MSG_0919",
+      "MSG_0920",
+      "MSG_0924",
+      "MSG_0975",
+      "MSG_0986"
+    ],
+    "related_item_ids": [
+      "TASK_0007"
+    ],
+    "summary": "16 chronological messages concern renew the library book. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-30",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0008",
+    "title": "review the model results",
+    "related_message_ids": [
+      "MSG_0019",
+      "MSG_0111",
+      "MSG_0173",
+      "MSG_0175",
+      "MSG_0306",
+      "MSG_0425",
+      "MSG_0467",
+      "MSG_0537",
+      "MSG_0783",
+      "MSG_0883",
+      "MSG_0905",
+      "MSG_0935",
+      "MSG_0973",
+      "MSG_0974"
+    ],
+    "related_item_ids": [
+      "TASK_0008"
+    ],
+    "summary": "14 chronological messages concern review the model results. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-30",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0009",
+    "title": "message msg_0023",
+    "related_message_ids": [
+      "MSG_0023"
+    ],
+    "related_item_ids": [
+      "EVENT_0009"
+    ],
+    "summary": "1 chronological messages concern message msg_0023. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-04",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0010",
+    "title": "confirm the interview slot",
+    "related_message_ids": [
+      "MSG_0027",
+      "MSG_0171",
+      "MSG_0195",
+      "MSG_0220",
+      "MSG_0314",
+      "MSG_0335",
+      "MSG_0480",
+      "MSG_0527",
+      "MSG_0557",
+      "MSG_0617",
+      "MSG_0906",
+      "MSG_0926",
+      "MSG_0972",
+      "MSG_0976",
+      "MSG_0982",
+      "MSG_1002",
+      "DEMO_001",
+      "DEMO_016"
+    ],
+    "related_item_ids": [
+      "TASK_0010"
+    ],
+    "summary": "18 chronological messages concern confirm the interview slot. Latest state: unclear. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "unclear",
+    "latest_deadline": "2026-10-02",
+    "confidence": 0.76
+  },
+  {
+    "group_id": "GROUP_0011",
+    "title": "email the signed document",
+    "related_message_ids": [
+      "MSG_0028",
+      "MSG_0065",
+      "MSG_0101",
+      "MSG_0309",
+      "MSG_0368",
+      "MSG_0394",
+      "MSG_0605",
+      "MSG_0799",
+      "MSG_0829",
+      "MSG_0862",
+      "MSG_0918",
+      "MSG_0927",
+      "MSG_0933",
+      "MSG_1015",
+      "DEMO_002"
+    ],
+    "related_item_ids": [
+      "TASK_0011"
+    ],
+    "summary": "15 chronological messages concern email the signed document. Latest state: completed. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "completed",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0012",
+    "title": "update the project tracker",
+    "related_message_ids": [
+      "MSG_0031",
+      "MSG_0038",
+      "MSG_0139",
+      "MSG_0300",
+      "MSG_0412",
+      "MSG_0622",
+      "MSG_0656",
+      "MSG_0708",
+      "MSG_0736",
+      "MSG_0884",
+      "MSG_0908",
+      "MSG_0911",
+      "MSG_0942",
+      "MSG_0996",
+      "MSG_1011",
+      "DEMO_003",
+      "DEMO_006"
+    ],
+    "related_item_ids": [
+      "TASK_0012"
+    ],
+    "summary": "17 chronological messages concern update the project tracker. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-10-06",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0013",
+    "title": "upload the assignment",
+    "related_message_ids": [
+      "MSG_0032",
+      "MSG_0269",
+      "MSG_0345",
+      "MSG_0498",
+      "MSG_0554",
+      "MSG_0633",
+      "MSG_0640",
+      "MSG_0670",
+      "MSG_0688",
+      "MSG_0761",
+      "MSG_0909",
+      "MSG_0929",
+      "DEMO_020"
+    ],
+    "related_item_ids": [
+      "TASK_0013"
+    ],
+    "summary": "13 chronological messages concern upload the assignment. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-10-20",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0014",
+    "title": "complete the onboarding form",
+    "related_message_ids": [
+      "MSG_0035",
+      "MSG_0045",
+      "MSG_0060",
+      "MSG_0331",
+      "MSG_0398",
+      "MSG_0420",
+      "MSG_0546",
+      "MSG_0551",
+      "MSG_0585",
+      "MSG_0624",
+      "MSG_0913",
+      "MSG_0916",
+      "MSG_0930",
+      "DEMO_021"
+    ],
+    "related_item_ids": [
+      "TASK_0014"
+    ],
+    "summary": "14 chronological messages concern complete the onboarding form. Latest state: in progress. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "in progress",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0015",
+    "title": "the study-group session",
+    "related_message_ids": [
+      "MSG_0036",
+      "MSG_0162",
+      "MSG_0223",
+      "MSG_0311",
+      "MSG_0508",
+      "MSG_0549",
+      "MSG_0623",
+      "MSG_0706",
+      "MSG_0793",
+      "MSG_0873",
+      "MSG_0956"
+    ],
+    "related_item_ids": [
+      "EVENT_0015"
+    ],
+    "summary": "11 chronological messages concern the study-group session. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-04",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0016",
+    "title": "message msg_0037",
+    "related_message_ids": [
+      "MSG_0037"
+    ],
+    "related_item_ids": [
+      "EVENT_0016"
+    ],
+    "summary": "1 chronological messages concern message msg_0037. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0017",
+    "title": "the meeting",
+    "related_message_ids": [
+      "MSG_0041",
+      "MSG_0110",
+      "MSG_0190",
+      "MSG_0198",
+      "MSG_0377",
+      "MSG_0457",
+      "MSG_0524",
+      "MSG_0559",
+      "MSG_0580",
+      "MSG_0816",
+      "MSG_1040",
+      "MSG_1050",
+      "MSG_1057",
+      "MSG_1062",
+      "MSG_1067"
+    ],
+    "related_item_ids": [
+      "TASK_0017"
+    ],
+    "summary": "15 chronological messages concern the meeting. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.76
+  },
+  {
+    "group_id": "GROUP_0018",
+    "title": "the client discussion",
+    "related_message_ids": [
+      "MSG_0042",
+      "MSG_0055",
+      "MSG_0258",
+      "MSG_0302",
+      "MSG_0356",
+      "MSG_0456",
+      "MSG_0588",
+      "MSG_0788",
+      "MSG_0868",
+      "MSG_0878",
+      "MSG_0957",
+      "MSG_0961"
+    ],
+    "related_item_ids": [
+      "EVENT_0018"
+    ],
+    "summary": "12 chronological messages concern the client discussion. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-09",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0019",
+    "title": "message msg_0043",
+    "related_message_ids": [
+      "MSG_0043"
+    ],
+    "related_item_ids": [
+      "EVENT_0019"
+    ],
+    "summary": "1 chronological messages concern message msg_0043. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-04",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0020",
+    "title": "complete the python exercise",
+    "related_message_ids": [
+      "MSG_0044",
+      "MSG_0114",
+      "MSG_0145",
+      "MSG_0245",
+      "MSG_0396",
+      "MSG_0422",
+      "MSG_0577",
+      "MSG_0694",
+      "MSG_0814",
+      "MSG_0898",
+      "MSG_0912",
+      "MSG_0938",
+      "MSG_0944",
+      "MSG_0987"
+    ],
+    "related_item_ids": [
+      "TASK_0020"
+    ],
+    "summary": "14 chronological messages concern complete the python exercise. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-10-01",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0021",
+    "title": "call the service centre",
+    "related_message_ids": [
+      "MSG_0046",
+      "MSG_0089",
+      "MSG_0115",
+      "MSG_0144",
+      "MSG_0150",
+      "MSG_0163",
+      "MSG_0251",
+      "MSG_0283",
+      "MSG_0503",
+      "MSG_0757",
+      "MSG_0914",
+      "MSG_0932",
+      "MSG_0939",
+      "MSG_0943",
+      "MSG_0946",
+      "MSG_0950",
+      "MSG_0988",
+      "MSG_0993",
+      "MSG_1008"
+    ],
+    "related_item_ids": [
+      "TASK_0021"
+    ],
+    "summary": "19 chronological messages concern call the service centre. Latest state: in progress. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "in progress",
+    "latest_deadline": "2026-10-02",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0022",
+    "title": "the product demo",
+    "related_message_ids": [
+      "MSG_0049",
+      "MSG_0077",
+      "MSG_0138",
+      "MSG_0338",
+      "MSG_0342",
+      "MSG_0423",
+      "MSG_0606",
+      "MSG_0619",
+      "MSG_0707",
+      "MSG_0759",
+      "MSG_0959",
+      "MSG_0965"
+    ],
+    "related_item_ids": [
+      "EVENT_0022"
+    ],
+    "summary": "12 chronological messages concern the product demo. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-01",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0023",
+    "title": "message msg_0051",
+    "related_message_ids": [
+      "MSG_0051"
+    ],
+    "related_item_ids": [
+      "EVENT_0023"
+    ],
+    "summary": "1 chronological messages concern message msg_0051. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-16",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0024",
+    "title": "message msg_0054",
+    "related_message_ids": [
+      "MSG_0054"
+    ],
+    "related_item_ids": [
+      "EVENT_0024"
+    ],
+    "summary": "1 chronological messages concern message msg_0054. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0025",
+    "title": "message msg_0056",
+    "related_message_ids": [
+      "MSG_0056"
+    ],
+    "related_item_ids": [
+      "TASK_0025"
+    ],
+    "summary": "1 chronological messages concern message msg_0056. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0026",
+    "title": "the ai workshop",
+    "related_message_ids": [
+      "MSG_0062",
+      "MSG_0067",
+      "MSG_0168",
+      "MSG_0244",
+      "MSG_0330",
+      "MSG_0449",
+      "MSG_0628",
+      "MSG_0745",
+      "MSG_0747",
+      "MSG_0895",
+      "MSG_0962",
+      "MSG_0964"
+    ],
+    "related_item_ids": [
+      "EVENT_0026"
+    ],
+    "summary": "12 chronological messages concern the ai workshop. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-09-30",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0027",
+    "title": "the project review",
+    "related_message_ids": [
+      "MSG_0066",
+      "MSG_0131",
+      "MSG_0151",
+      "MSG_0216",
+      "MSG_0357",
+      "MSG_0382",
+      "MSG_0427",
+      "MSG_0674",
+      "MSG_0693",
+      "MSG_0792",
+      "MSG_0963"
+    ],
+    "related_item_ids": [
+      "EVENT_0027"
+    ],
+    "summary": "11 chronological messages concern the project review. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-09-29",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0028",
+    "title": "finish the test cases",
+    "related_message_ids": [
+      "MSG_0088",
+      "MSG_0153",
+      "MSG_0210",
+      "MSG_0221",
+      "MSG_0289",
+      "MSG_0468",
+      "MSG_0574",
+      "MSG_0602",
+      "MSG_0618",
+      "MSG_0826",
+      "MSG_0931",
+      "MSG_0947",
+      "MSG_0979",
+      "MSG_0983",
+      "MSG_1010"
+    ],
+    "related_item_ids": [
+      "TASK_0028"
+    ],
+    "summary": "15 chronological messages concern finish the test cases. Latest state: in progress. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "in progress",
+    "latest_deadline": "2026-09-27",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0029",
+    "title": "message msg_0097",
+    "related_message_ids": [
+      "MSG_0097"
+    ],
+    "related_item_ids": [
+      "EVENT_0029"
+    ],
+    "summary": "1 chronological messages concern message msg_0097. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-04",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0030",
+    "title": "message msg_0098",
+    "related_message_ids": [
+      "MSG_0098"
+    ],
+    "related_item_ids": [
+      "EVENT_0030"
+    ],
+    "summary": "1 chronological messages concern message msg_0098. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0031",
+    "title": "message msg_0100",
+    "related_message_ids": [
+      "MSG_0100"
+    ],
+    "related_item_ids": [
+      "EVENT_0031"
+    ],
+    "summary": "1 chronological messages concern message msg_0100. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-16",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0032",
+    "title": "send the revised presentation",
+    "related_message_ids": [
+      "MSG_0102",
+      "MSG_0112",
+      "MSG_0231",
+      "MSG_0307",
+      "MSG_0317",
+      "MSG_0407",
+      "MSG_0512",
+      "MSG_0662",
+      "MSG_0725",
+      "MSG_0780",
+      "MSG_0934",
+      "MSG_0936",
+      "MSG_0985"
+    ],
+    "related_item_ids": [
+      "TASK_0032"
+    ],
+    "summary": "13 chronological messages concern send the revised presentation. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-29",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0033",
+    "title": "the technical interview",
+    "related_message_ids": [
+      "MSG_0103",
+      "MSG_0282",
+      "MSG_0316",
+      "MSG_0359",
+      "MSG_0413",
+      "MSG_0445",
+      "MSG_0579",
+      "MSG_0630",
+      "MSG_0831",
+      "MSG_0837",
+      "MSG_0968"
+    ],
+    "related_item_ids": [
+      "EVENT_0033"
+    ],
+    "summary": "11 chronological messages concern the technical interview. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-04",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0034",
+    "title": "prepare the demo video",
+    "related_message_ids": [
+      "MSG_0113",
+      "MSG_0136",
+      "MSG_0147",
+      "MSG_0203",
+      "MSG_0361",
+      "MSG_0513",
+      "MSG_0561",
+      "MSG_0690",
+      "MSG_0850",
+      "MSG_0851",
+      "MSG_0937",
+      "MSG_0941",
+      "MSG_0945",
+      "MSG_0977"
+    ],
+    "related_item_ids": [
+      "TASK_0034"
+    ],
+    "summary": "14 chronological messages concern prepare the demo video. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-27",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0035",
+    "title": "send the expense receipt",
+    "related_message_ids": [
+      "MSG_0119",
+      "MSG_0219",
+      "MSG_0358",
+      "MSG_0473",
+      "MSG_0485",
+      "MSG_0531",
+      "MSG_0722",
+      "MSG_0776",
+      "MSG_0815",
+      "MSG_0870",
+      "MSG_0940",
+      "MSG_0981"
+    ],
+    "related_item_ids": [
+      "TASK_0035"
+    ],
+    "summary": "12 chronological messages concern send the expense receipt. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-10-01",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0036",
+    "title": "message msg_0121",
+    "related_message_ids": [
+      "MSG_0121"
+    ],
+    "related_item_ids": [
+      "TASK_0036"
+    ],
+    "summary": "1 chronological messages concern message msg_0121. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0037",
+    "title": "message msg_0122",
+    "related_message_ids": [
+      "MSG_0122"
+    ],
+    "related_item_ids": [
+      "EVENT_0037"
+    ],
+    "summary": "1 chronological messages concern message msg_0122. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-11",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0038",
+    "title": "message msg_0123",
+    "related_message_ids": [
+      "MSG_0123"
+    ],
+    "related_item_ids": [
+      "EVENT_0038"
+    ],
+    "summary": "1 chronological messages concern message msg_0123. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-19",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0039",
+    "title": "message msg_0124",
+    "related_message_ids": [
+      "MSG_0124"
+    ],
+    "related_item_ids": [
+      "EVENT_0039"
+    ],
+    "summary": "1 chronological messages concern message msg_0124. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0040",
+    "title": "message msg_0127",
+    "related_message_ids": [
+      "MSG_0127"
+    ],
+    "related_item_ids": [
+      "EVENT_0040"
+    ],
+    "summary": "1 chronological messages concern message msg_0127. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-11",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0041",
+    "title": "message msg_0129",
+    "related_message_ids": [
+      "MSG_0129"
+    ],
+    "related_item_ids": [
+      "EVENT_0041"
+    ],
+    "summary": "1 chronological messages concern message msg_0129. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-14",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0042",
+    "title": "message msg_0133",
+    "related_message_ids": [
+      "MSG_0133"
+    ],
+    "related_item_ids": [
+      "EVENT_0042"
+    ],
+    "summary": "1 chronological messages concern message msg_0133. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0043",
+    "title": "message msg_0135",
+    "related_message_ids": [
+      "MSG_0135"
+    ],
+    "related_item_ids": [
+      "EVENT_0043"
+    ],
+    "summary": "1 chronological messages concern message msg_0135. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-21",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0044",
+    "title": "message msg_0154",
+    "related_message_ids": [
+      "MSG_0154"
+    ],
+    "related_item_ids": [
+      "EVENT_0044"
+    ],
+    "summary": "1 chronological messages concern message msg_0154. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-04",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0045",
+    "title": "message msg_0156",
+    "related_message_ids": [
+      "MSG_0156"
+    ],
+    "related_item_ids": [
+      "EVENT_0045"
+    ],
+    "summary": "1 chronological messages concern message msg_0156. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-14",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0046",
+    "title": "verify the dataset labels",
+    "related_message_ids": [
+      "MSG_0157",
+      "MSG_0226",
+      "MSG_0360",
+      "MSG_0417",
+      "MSG_0455",
+      "MSG_0483",
+      "MSG_0517",
+      "MSG_0607",
+      "MSG_0612",
+      "MSG_0658",
+      "MSG_0948",
+      "MSG_0984"
+    ],
+    "related_item_ids": [
+      "TASK_0046"
+    ],
+    "summary": "12 chronological messages concern verify the dataset labels. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-28",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0047",
+    "title": "submit the weekly report",
+    "related_message_ids": [
+      "MSG_0160",
+      "MSG_0208",
+      "MSG_0369",
+      "MSG_0379",
+      "MSG_0530",
+      "MSG_0547",
+      "MSG_0552",
+      "MSG_0639",
+      "MSG_0730",
+      "MSG_0824",
+      "MSG_0949",
+      "MSG_0978"
+    ],
+    "related_item_ids": [
+      "TASK_0047"
+    ],
+    "summary": "12 chronological messages concern submit the weekly report. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-28",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0048",
+    "title": "message msg_0169",
+    "related_message_ids": [
+      "MSG_0169"
+    ],
+    "related_item_ids": [
+      "EVENT_0048"
+    ],
+    "summary": "1 chronological messages concern message msg_0169. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0049",
+    "title": "share the meeting notes",
+    "related_message_ids": [
+      "MSG_0170",
+      "MSG_0280",
+      "MSG_0556",
+      "MSG_0566",
+      "MSG_0652",
+      "MSG_0716",
+      "MSG_0720",
+      "MSG_0787",
+      "MSG_0795",
+      "MSG_0819",
+      "MSG_0971",
+      "MSG_0992",
+      "MSG_1007"
+    ],
+    "related_item_ids": [
+      "TASK_0049"
+    ],
+    "summary": "13 chronological messages concern share the meeting notes. Latest state: in progress. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "in progress",
+    "latest_deadline": "2026-09-27",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0050",
+    "title": "message msg_0177",
+    "related_message_ids": [
+      "MSG_0177"
+    ],
+    "related_item_ids": [
+      "EVENT_0050"
+    ],
+    "summary": "1 chronological messages concern message msg_0177. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-21",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0051",
+    "title": "message msg_0184",
+    "related_message_ids": [
+      "MSG_0184"
+    ],
+    "related_item_ids": [
+      "EVENT_0051"
+    ],
+    "summary": "1 chronological messages concern message msg_0184. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0052",
+    "title": "message msg_0193",
+    "related_message_ids": [
+      "MSG_0193"
+    ],
+    "related_item_ids": [
+      "TASK_0052"
+    ],
+    "summary": "1 chronological messages concern message msg_0193. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0053",
+    "title": "message msg_0201",
+    "related_message_ids": [
+      "MSG_0201"
+    ],
+    "related_item_ids": [
+      "EVENT_0053"
+    ],
+    "summary": "1 chronological messages concern message msg_0201. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-04",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0054",
+    "title": "message msg_0207",
+    "related_message_ids": [
+      "MSG_0207"
+    ],
+    "related_item_ids": [
+      "EVENT_0054"
+    ],
+    "summary": "1 chronological messages concern message msg_0207. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0055",
+    "title": "message msg_0209",
+    "related_message_ids": [
+      "MSG_0209"
+    ],
+    "related_item_ids": [
+      "EVENT_0055"
+    ],
+    "summary": "1 chronological messages concern message msg_0209. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-19",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0056",
+    "title": "message msg_0213",
+    "related_message_ids": [
+      "MSG_0213"
+    ],
+    "related_item_ids": [
+      "EVENT_0056"
+    ],
+    "summary": "1 chronological messages concern message msg_0213. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0057",
+    "title": "message msg_0217",
+    "related_message_ids": [
+      "MSG_0217"
+    ],
+    "related_item_ids": [
+      "EVENT_0057"
+    ],
+    "summary": "1 chronological messages concern message msg_0217. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0058",
+    "title": "message msg_0218",
+    "related_message_ids": [
+      "MSG_0218"
+    ],
+    "related_item_ids": [
+      "EVENT_0058"
+    ],
+    "summary": "1 chronological messages concern message msg_0218. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-16",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0059",
+    "title": "message msg_0249",
+    "related_message_ids": [
+      "MSG_0249"
+    ],
+    "related_item_ids": [
+      "EVENT_0059"
+    ],
+    "summary": "1 chronological messages concern message msg_0249. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-21",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0060",
+    "title": "back up the project files",
+    "related_message_ids": [
+      "MSG_0252",
+      "MSG_0312",
+      "MSG_0334",
+      "MSG_0340",
+      "MSG_0401",
+      "MSG_0615",
+      "MSG_0657",
+      "MSG_0659",
+      "MSG_0864",
+      "MSG_0865",
+      "MSG_0989",
+      "MSG_1001"
+    ],
+    "related_item_ids": [
+      "TASK_0060"
+    ],
+    "summary": "12 chronological messages concern back up the project files. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-27",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0061",
+    "title": "message msg_0268",
+    "related_message_ids": [
+      "MSG_0268"
+    ],
+    "related_item_ids": [
+      "EVENT_0061"
+    ],
+    "summary": "1 chronological messages concern message msg_0268. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-11",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0062",
+    "title": "the design review",
+    "related_message_ids": [
+      "MSG_0271",
+      "MSG_0293",
+      "MSG_0363",
+      "MSG_0414",
+      "MSG_0565",
+      "MSG_0616",
+      "MSG_0800",
+      "MSG_0810",
+      "MSG_0849",
+      "MSG_0894"
+    ],
+    "related_item_ids": [
+      "EVENT_0062"
+    ],
+    "summary": "10 chronological messages concern the design review. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-20",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0063",
+    "title": "message msg_0275",
+    "related_message_ids": [
+      "MSG_0275"
+    ],
+    "related_item_ids": [
+      "EVENT_0063"
+    ],
+    "summary": "1 chronological messages concern message msg_0275. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-19",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0064",
+    "title": "message msg_0278",
+    "related_message_ids": [
+      "MSG_0278"
+    ],
+    "related_item_ids": [
+      "EVENT_0064"
+    ],
+    "summary": "1 chronological messages concern message msg_0278. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0065",
+    "title": "message msg_0294",
+    "related_message_ids": [
+      "MSG_0294"
+    ],
+    "related_item_ids": [
+      "EVENT_0065"
+    ],
+    "summary": "1 chronological messages concern message msg_0294. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-11",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0066",
+    "title": "message msg_0310",
+    "related_message_ids": [
+      "MSG_0310"
+    ],
+    "related_item_ids": [
+      "TASK_0066"
+    ],
+    "summary": "1 chronological messages concern message msg_0310. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0067",
+    "title": "message msg_0323",
+    "related_message_ids": [
+      "MSG_0323"
+    ],
+    "related_item_ids": [
+      "TASK_0067"
+    ],
+    "summary": "1 chronological messages concern message msg_0323. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0068",
+    "title": "the college seminar",
+    "related_message_ids": [
+      "MSG_0327",
+      "MSG_0384",
+      "MSG_0450",
+      "MSG_0519",
+      "MSG_0600",
+      "MSG_0798",
+      "MSG_0860",
+      "MSG_0877",
+      "MSG_0882",
+      "MSG_0900"
+    ],
+    "related_item_ids": [
+      "EVENT_0068"
+    ],
+    "summary": "10 chronological messages concern the college seminar. Latest state: pending. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "pending",
+    "latest_deadline": "2026-09-15",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0069",
+    "title": "message msg_0350",
+    "related_message_ids": [
+      "MSG_0350"
+    ],
+    "related_item_ids": [
+      "EVENT_0069"
+    ],
+    "summary": "1 chronological messages concern message msg_0350. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0070",
+    "title": "message msg_0354",
+    "related_message_ids": [
+      "MSG_0354"
+    ],
+    "related_item_ids": [
+      "EVENT_0070"
+    ],
+    "summary": "1 chronological messages concern message msg_0354. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0071",
+    "title": "message msg_0386",
+    "related_message_ids": [
+      "MSG_0386"
+    ],
+    "related_item_ids": [
+      "TASK_0071"
+    ],
+    "summary": "1 chronological messages concern message msg_0386. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0072",
+    "title": "message msg_0393",
+    "related_message_ids": [
+      "MSG_0393"
+    ],
+    "related_item_ids": [
+      "TASK_0072"
+    ],
+    "summary": "1 chronological messages concern message msg_0393. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0073",
+    "title": "message msg_0405",
+    "related_message_ids": [
+      "MSG_0405"
+    ],
+    "related_item_ids": [
+      "EVENT_0073"
+    ],
+    "summary": "1 chronological messages concern message msg_0405. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-16",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0074",
+    "title": "message msg_0410",
+    "related_message_ids": [
+      "MSG_0410"
+    ],
+    "related_item_ids": [
+      "TASK_0074"
+    ],
+    "summary": "1 chronological messages concern message msg_0410. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0075",
+    "title": "message msg_0424",
+    "related_message_ids": [
+      "MSG_0424"
+    ],
+    "related_item_ids": [
+      "EVENT_0075"
+    ],
+    "summary": "1 chronological messages concern message msg_0424. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-11",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0076",
+    "title": "message msg_0435",
+    "related_message_ids": [
+      "MSG_0435"
+    ],
+    "related_item_ids": [
+      "EVENT_0076"
+    ],
+    "summary": "1 chronological messages concern message msg_0435. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-14",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0077",
+    "title": "message msg_0438",
+    "related_message_ids": [
+      "MSG_0438"
+    ],
+    "related_item_ids": [
+      "TASK_0077"
+    ],
+    "summary": "1 chronological messages concern message msg_0438. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0078",
+    "title": "message msg_0444",
+    "related_message_ids": [
+      "MSG_0444"
+    ],
+    "related_item_ids": [
+      "EVENT_0078"
+    ],
+    "summary": "1 chronological messages concern message msg_0444. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0079",
+    "title": "message msg_0458",
+    "related_message_ids": [
+      "MSG_0458"
+    ],
+    "related_item_ids": [
+      "EVENT_0079"
+    ],
+    "summary": "1 chronological messages concern message msg_0458. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-04",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0080",
+    "title": "message msg_0462",
+    "related_message_ids": [
+      "MSG_0462"
+    ],
+    "related_item_ids": [
+      "EVENT_0080"
+    ],
+    "summary": "1 chronological messages concern message msg_0462. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0081",
+    "title": "message msg_0465",
+    "related_message_ids": [
+      "MSG_0465"
+    ],
+    "related_item_ids": [
+      "EVENT_0081"
+    ],
+    "summary": "1 chronological messages concern message msg_0465. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0082",
+    "title": "message msg_0479",
+    "related_message_ids": [
+      "MSG_0479"
+    ],
+    "related_item_ids": [
+      "EVENT_0082"
+    ],
+    "summary": "1 chronological messages concern message msg_0479. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-14",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0083",
+    "title": "message msg_0484",
+    "related_message_ids": [
+      "MSG_0484"
+    ],
+    "related_item_ids": [
+      "EVENT_0083"
+    ],
+    "summary": "1 chronological messages concern message msg_0484. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-04",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0084",
+    "title": "message msg_0486",
+    "related_message_ids": [
+      "MSG_0486"
+    ],
+    "related_item_ids": [
+      "TASK_0084"
+    ],
+    "summary": "1 chronological messages concern message msg_0486. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0085",
+    "title": "message msg_0488",
+    "related_message_ids": [
+      "MSG_0488"
+    ],
+    "related_item_ids": [
+      "EVENT_0085"
+    ],
+    "summary": "1 chronological messages concern message msg_0488. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-16",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0086",
+    "title": "message msg_0492",
+    "related_message_ids": [
+      "MSG_0492"
+    ],
+    "related_item_ids": [
+      "TASK_0086"
+    ],
+    "summary": "1 chronological messages concern message msg_0492. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0087",
+    "title": "message msg_0493",
+    "related_message_ids": [
+      "MSG_0493"
+    ],
+    "related_item_ids": [
+      "EVENT_0087"
+    ],
+    "summary": "1 chronological messages concern message msg_0493. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0088",
+    "title": "message msg_0495",
+    "related_message_ids": [
+      "MSG_0495"
+    ],
+    "related_item_ids": [
+      "TASK_0088"
+    ],
+    "summary": "1 chronological messages concern message msg_0495. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0089",
+    "title": "message msg_0502",
+    "related_message_ids": [
+      "MSG_0502"
+    ],
+    "related_item_ids": [
+      "EVENT_0089"
+    ],
+    "summary": "1 chronological messages concern message msg_0502. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0090",
+    "title": "message msg_0505",
+    "related_message_ids": [
+      "MSG_0505"
+    ],
+    "related_item_ids": [
+      "TASK_0090"
+    ],
+    "summary": "1 chronological messages concern message msg_0505. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0091",
+    "title": "message msg_0511",
+    "related_message_ids": [
+      "MSG_0511"
+    ],
+    "related_item_ids": [
+      "EVENT_0091"
+    ],
+    "summary": "1 chronological messages concern message msg_0511. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-11",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0092",
+    "title": "message msg_0526",
+    "related_message_ids": [
+      "MSG_0526"
+    ],
+    "related_item_ids": [
+      "EVENT_0092"
+    ],
+    "summary": "1 chronological messages concern message msg_0526. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0093",
+    "title": "message msg_0584",
+    "related_message_ids": [
+      "MSG_0584"
+    ],
+    "related_item_ids": [
+      "EVENT_0093"
+    ],
+    "summary": "1 chronological messages concern message msg_0584. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-19",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0094",
+    "title": "message msg_0590",
+    "related_message_ids": [
+      "MSG_0590"
+    ],
+    "related_item_ids": [
+      "EVENT_0094"
+    ],
+    "summary": "1 chronological messages concern message msg_0590. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0095",
+    "title": "message msg_0592",
+    "related_message_ids": [
+      "MSG_0592"
+    ],
+    "related_item_ids": [
+      "EVENT_0095"
+    ],
+    "summary": "1 chronological messages concern message msg_0592. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-21",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0096",
+    "title": "message msg_0601",
+    "related_message_ids": [
+      "MSG_0601"
+    ],
+    "related_item_ids": [
+      "EVENT_0096"
+    ],
+    "summary": "1 chronological messages concern message msg_0601. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-21",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0097",
+    "title": "message msg_0603",
+    "related_message_ids": [
+      "MSG_0603"
+    ],
+    "related_item_ids": [
+      "EVENT_0097"
+    ],
+    "summary": "1 chronological messages concern message msg_0603. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0098",
+    "title": "message msg_0631",
+    "related_message_ids": [
+      "MSG_0631"
+    ],
+    "related_item_ids": [
+      "EVENT_0098"
+    ],
+    "summary": "1 chronological messages concern message msg_0631. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0099",
+    "title": "message msg_0634",
+    "related_message_ids": [
+      "MSG_0634"
+    ],
+    "related_item_ids": [
+      "TASK_0099"
+    ],
+    "summary": "1 chronological messages concern message msg_0634. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0100",
+    "title": "message msg_0635",
+    "related_message_ids": [
+      "MSG_0635"
+    ],
+    "related_item_ids": [
+      "EVENT_0100"
+    ],
+    "summary": "1 chronological messages concern message msg_0635. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0101",
+    "title": "message msg_0637",
+    "related_message_ids": [
+      "MSG_0637"
+    ],
+    "related_item_ids": [
+      "EVENT_0101"
+    ],
+    "summary": "1 chronological messages concern message msg_0637. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0102",
+    "title": "message msg_0643",
+    "related_message_ids": [
+      "MSG_0643"
+    ],
+    "related_item_ids": [
+      "EVENT_0102"
+    ],
+    "summary": "1 chronological messages concern message msg_0643. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-16",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0103",
+    "title": "message msg_0645",
+    "related_message_ids": [
+      "MSG_0645"
+    ],
+    "related_item_ids": [
+      "EVENT_0103"
+    ],
+    "summary": "1 chronological messages concern message msg_0645. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0104",
+    "title": "message msg_0646",
+    "related_message_ids": [
+      "MSG_0646"
+    ],
+    "related_item_ids": [
+      "EVENT_0104"
+    ],
+    "summary": "1 chronological messages concern message msg_0646. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-14",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0105",
+    "title": "message msg_0654",
+    "related_message_ids": [
+      "MSG_0654"
+    ],
+    "related_item_ids": [
+      "TASK_0105"
+    ],
+    "summary": "1 chronological messages concern message msg_0654. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0106",
+    "title": "message msg_0664",
+    "related_message_ids": [
+      "MSG_0664"
+    ],
+    "related_item_ids": [
+      "EVENT_0106"
+    ],
+    "summary": "1 chronological messages concern message msg_0664. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-11",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0107",
+    "title": "message msg_0668",
+    "related_message_ids": [
+      "MSG_0668"
+    ],
+    "related_item_ids": [
+      "EVENT_0107"
+    ],
+    "summary": "1 chronological messages concern message msg_0668. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-21",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0108",
+    "title": "message msg_0673",
+    "related_message_ids": [
+      "MSG_0673"
+    ],
+    "related_item_ids": [
+      "EVENT_0108"
+    ],
+    "summary": "1 chronological messages concern message msg_0673. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-21",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0109",
+    "title": "message msg_0697",
+    "related_message_ids": [
+      "MSG_0697"
+    ],
+    "related_item_ids": [
+      "EVENT_0109"
+    ],
+    "summary": "1 chronological messages concern message msg_0697. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0110",
+    "title": "message msg_0711",
+    "related_message_ids": [
+      "MSG_0711"
+    ],
+    "related_item_ids": [
+      "EVENT_0110"
+    ],
+    "summary": "1 chronological messages concern message msg_0711. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0111",
+    "title": "message msg_0717",
+    "related_message_ids": [
+      "MSG_0717"
+    ],
+    "related_item_ids": [
+      "TASK_0111"
+    ],
+    "summary": "1 chronological messages concern message msg_0717. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0112",
+    "title": "message msg_0719",
+    "related_message_ids": [
+      "MSG_0719"
+    ],
+    "related_item_ids": [
+      "EVENT_0112"
+    ],
+    "summary": "1 chronological messages concern message msg_0719. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0113",
+    "title": "message msg_0744",
+    "related_message_ids": [
+      "MSG_0744"
+    ],
+    "related_item_ids": [
+      "EVENT_0113"
+    ],
+    "summary": "1 chronological messages concern message msg_0744. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0114",
+    "title": "message msg_0770",
+    "related_message_ids": [
+      "MSG_0770"
+    ],
+    "related_item_ids": [
+      "EVENT_0114"
+    ],
+    "summary": "1 chronological messages concern message msg_0770. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0115",
+    "title": "message msg_0775",
+    "related_message_ids": [
+      "MSG_0775"
+    ],
+    "related_item_ids": [
+      "TASK_0115"
+    ],
+    "summary": "1 chronological messages concern message msg_0775. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0116",
+    "title": "message msg_0789",
+    "related_message_ids": [
+      "MSG_0789"
+    ],
+    "related_item_ids": [
+      "EVENT_0116"
+    ],
+    "summary": "1 chronological messages concern message msg_0789. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0117",
+    "title": "message msg_0797",
+    "related_message_ids": [
+      "MSG_0797"
+    ],
+    "related_item_ids": [
+      "EVENT_0117"
+    ],
+    "summary": "1 chronological messages concern message msg_0797. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-04",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0118",
+    "title": "message msg_0801",
+    "related_message_ids": [
+      "MSG_0801"
+    ],
+    "related_item_ids": [
+      "EVENT_0118"
+    ],
+    "summary": "1 chronological messages concern message msg_0801. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0119",
+    "title": "message msg_0811",
+    "related_message_ids": [
+      "MSG_0811"
+    ],
+    "related_item_ids": [
+      "TASK_0119"
+    ],
+    "summary": "1 chronological messages concern message msg_0811. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0120",
+    "title": "message msg_0821",
+    "related_message_ids": [
+      "MSG_0821"
+    ],
+    "related_item_ids": [
+      "EVENT_0120"
+    ],
+    "summary": "1 chronological messages concern message msg_0821. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-14",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0121",
+    "title": "message msg_0822",
+    "related_message_ids": [
+      "MSG_0822"
+    ],
+    "related_item_ids": [
+      "EVENT_0121"
+    ],
+    "summary": "1 chronological messages concern message msg_0822. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-14",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0122",
+    "title": "message msg_0823",
+    "related_message_ids": [
+      "MSG_0823"
+    ],
+    "related_item_ids": [
+      "EVENT_0122"
+    ],
+    "summary": "1 chronological messages concern message msg_0823. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-19",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0123",
+    "title": "the report",
+    "related_message_ids": [
+      "MSG_0825",
+      "MSG_0888",
+      "MSG_1061",
+      "MSG_1066"
+    ],
+    "related_item_ids": [
+      "TASK_0123"
+    ],
+    "summary": "4 chronological messages concern the report. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.76
+  },
+  {
+    "group_id": "GROUP_0124",
+    "title": "message msg_0827",
+    "related_message_ids": [
+      "MSG_0827"
+    ],
+    "related_item_ids": [
+      "TASK_0124"
+    ],
+    "summary": "1 chronological messages concern message msg_0827. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0125",
+    "title": "message msg_0840",
+    "related_message_ids": [
+      "MSG_0840"
+    ],
+    "related_item_ids": [
+      "EVENT_0125"
+    ],
+    "summary": "1 chronological messages concern message msg_0840. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0126",
+    "title": "message msg_0845",
+    "related_message_ids": [
+      "MSG_0845"
+    ],
+    "related_item_ids": [
+      "EVENT_0126"
+    ],
+    "summary": "1 chronological messages concern message msg_0845. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0127",
+    "title": "message msg_0859",
+    "related_message_ids": [
+      "MSG_0859"
+    ],
+    "related_item_ids": [
+      "TASK_0127"
+    ],
+    "summary": "1 chronological messages concern message msg_0859. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": null,
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0128",
+    "title": "message msg_0861",
+    "related_message_ids": [
+      "MSG_0861"
+    ],
+    "related_item_ids": [
+      "EVENT_0128"
+    ],
+    "summary": "1 chronological messages concern message msg_0861. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-11",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0129",
+    "title": "message msg_0866",
+    "related_message_ids": [
+      "MSG_0866"
+    ],
+    "related_item_ids": [
+      "EVENT_0129"
+    ],
+    "summary": "1 chronological messages concern message msg_0866. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-06",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0130",
+    "title": "message msg_0871",
+    "related_message_ids": [
+      "MSG_0871"
+    ],
+    "related_item_ids": [
+      "EVENT_0130"
+    ],
+    "summary": "1 chronological messages concern message msg_0871. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-19",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0131",
+    "title": "message msg_0886",
+    "related_message_ids": [
+      "MSG_0886"
+    ],
+    "related_item_ids": [
+      "EVENT_0131"
+    ],
+    "summary": "1 chronological messages concern message msg_0886. Latest state: unclear.",
+    "status": "unclear",
+    "latest_deadline": null,
+    "confidence": 0.63
+  },
+  {
+    "group_id": "GROUP_0132",
+    "title": "the family dinner",
+    "related_message_ids": [
+      "MSG_0951",
+      "MSG_0958"
+    ],
+    "related_item_ids": [
+      "TASK_0132"
+    ],
+    "summary": "2 chronological messages concern the family dinner. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-06",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0133",
+    "title": "the mentor catch-up",
+    "related_message_ids": [
+      "MSG_0952",
+      "MSG_0969"
+    ],
+    "related_item_ids": [
+      "TASK_0133"
+    ],
+    "summary": "2 chronological messages concern the mentor catch-up. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-05",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0134",
+    "title": "the team stand-up",
+    "related_message_ids": [
+      "MSG_0954",
+      "DEMO_008"
+    ],
+    "related_item_ids": [
+      "TASK_0134"
+    ],
+    "summary": "2 chronological messages concern the team stand-up. Latest state: cancelled.",
+    "status": "cancelled",
+    "latest_deadline": "2026-10-02",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0135",
+    "title": "the doctor appointment",
+    "related_message_ids": [
+      "MSG_0960"
+    ],
+    "related_item_ids": [
+      "TASK_0135"
+    ],
+    "summary": "1 chronological messages concern the doctor appointment. Latest state: rescheduled.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-08",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0136",
+    "title": "the placement briefing",
+    "related_message_ids": [
+      "MSG_0966",
+      "MSG_0970"
+    ],
+    "related_item_ids": [
+      "TASK_0136"
+    ],
+    "summary": "2 chronological messages concern the placement briefing. Latest state: rescheduled. Multiple explicit dates were observed; the latest message supplies the current candidate.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-06",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0137",
+    "title": "the sprint planning",
+    "related_message_ids": [
+      "MSG_0967"
+    ],
+    "related_item_ids": [
+      "TASK_0137"
+    ],
+    "summary": "1 chronological messages concern the sprint planning. Latest state: rescheduled.",
+    "status": "rescheduled",
+    "latest_deadline": "2026-10-03",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0138",
+    "title": "prepare the offline inference demo",
+    "related_message_ids": [
+      "MSG_1016",
+      "MSG_1026"
+    ],
+    "related_item_ids": [
+      "EVENT_0138"
+    ],
+    "summary": "2 chronological messages concern prepare the offline inference demo. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-09-30",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0139",
+    "title": "compare two embedding models",
+    "related_message_ids": [
+      "MSG_1017",
+      "MSG_1027"
+    ],
+    "related_item_ids": [
+      "TASK_0139"
+    ],
+    "summary": "2 chronological messages concern compare two embedding models. Latest state: in progress.",
+    "status": "in progress",
+    "latest_deadline": "2026-10-01",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0140",
+    "title": "document privacy-routing decisions",
+    "related_message_ids": [
+      "MSG_1018",
+      "MSG_1028"
+    ],
+    "related_item_ids": [
+      "TASK_0140"
+    ],
+    "summary": "2 chronological messages concern document privacy-routing decisions. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-10-02",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0141",
+    "title": "create a latency chart",
+    "related_message_ids": [
+      "MSG_1019",
+      "MSG_1029"
+    ],
+    "related_item_ids": [
+      "TASK_0141"
+    ],
+    "summary": "2 chronological messages concern create a latency chart. Latest state: in progress.",
+    "status": "in progress",
+    "latest_deadline": "2026-10-03",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0142",
+    "title": "review the quantization results",
+    "related_message_ids": [
+      "MSG_1020",
+      "MSG_1030"
+    ],
+    "related_item_ids": [
+      "EVENT_0142"
+    ],
+    "summary": "2 chronological messages concern review the quantization results. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-10-04",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0143",
+    "title": "test the assistant without internet",
+    "related_message_ids": [
+      "MSG_1021",
+      "MSG_1031"
+    ],
+    "related_item_ids": [
+      "TASK_0143"
+    ],
+    "summary": "2 chronological messages concern test the assistant without internet. Latest state: in progress.",
+    "status": "in progress",
+    "latest_deadline": "2026-10-05",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0144",
+    "title": "update the architecture diagram",
+    "related_message_ids": [
+      "MSG_1022",
+      "MSG_1032"
+    ],
+    "related_item_ids": [
+      "TASK_0144"
+    ],
+    "summary": "2 chronological messages concern update the architecture diagram. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-10-06",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0145",
+    "title": "measure memory usage",
+    "related_message_ids": [
+      "MSG_1023",
+      "MSG_1033"
+    ],
+    "related_item_ids": [
+      "TASK_0145"
+    ],
+    "summary": "2 chronological messages concern measure memory usage. Latest state: in progress.",
+    "status": "in progress",
+    "latest_deadline": "2026-10-07",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0146",
+    "title": "prepare the l2 presentation",
+    "related_message_ids": [
+      "MSG_1024",
+      "MSG_1034"
+    ],
+    "related_item_ids": [
+      "EVENT_0146"
+    ],
+    "summary": "2 chronological messages concern prepare the l2 presentation. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-10-08",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0147",
+    "title": "validate the mandatory queries",
+    "related_message_ids": [
+      "MSG_1025",
+      "MSG_1035"
+    ],
+    "related_item_ids": [
+      "TASK_0147"
+    ],
+    "summary": "2 chronological messages concern validate the mandatory queries. Latest state: in progress.",
+    "status": "in progress",
+    "latest_deadline": "2026-10-09",
+    "confidence": 0.91
+  },
+  {
+    "group_id": "GROUP_0148",
+    "title": "test the optimized assistant in offline mode",
+    "related_message_ids": [
+      "DEMO_010"
+    ],
+    "related_item_ids": [
+      "TASK_0148"
+    ],
+    "summary": "1 chronological messages concern test the optimized assistant in offline mode. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-10-09",
+    "confidence": 0.78
+  },
+  {
+    "group_id": "GROUP_0149",
+    "title": "message demo_011",
+    "related_message_ids": [
+      "DEMO_011"
+    ],
+    "related_item_ids": [
+      "EVENT_0149"
+    ],
+    "summary": "1 chronological messages concern message demo_011. Latest state: pending.",
+    "status": "pending",
+    "latest_deadline": "2026-10-08",
+    "confidence": 0.78
+  }
+]

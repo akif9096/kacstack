@@ -164,6 +164,81 @@ python src/pipeline.py --data data/messages.csv --outdir output
 streamlit run app.py
 ```
 
+## L2 extension
+
+L2 extends the same L1 classifier, extractor, and sensitive-data detector;
+it does not create a separate application. The runner processes the original
+900 rows, then `l2_messages.csv`, then the unseen demo batch in chronological
+order:
+
+```bash
+python src/l2.py --l1 data/messages.csv \
+  --l2 L2_Candidate_Dataset/l2_messages.csv \
+  --demo L2_Candidate_Dataset/l2_demo_messages.csv \
+  --queries L2_Candidate_Dataset/l2_demo_queries.csv --outdir output
+```
+
+The supplied L2 datasets are ignored by Git and must not be committed.
+
+### Priority and state updates
+
+`src/l2.py` assigns `critical`, `high`, `medium`, or `low` using multiple
+signals: overdue/today/tomorrow deadlines, urgency, important prefixes,
+response requirements, event category, sensitivity risk, and completion or
+cancellation state. Every decision includes `message_id`, stable `item_id`,
+signals, reason, and a heuristic confidence. Later chronological messages
+update the related group state and can change the current deadline, schedule,
+or status.
+
+### Related-message grouping
+
+Messages are normalized to explicit subject phrases (for example, `upload the
+assignment` or `the internship orientation`). Groups are built in timestamp
+order, and follow-ups, cancellations, completion notices, moved schedules,
+and uncertainty markers update the same group. This produces
+`output/related_groups.json` with the group title, message IDs, item IDs,
+current status, latest explicit date, summary, and confidence.
+
+### Retrieval and assistant
+
+The assistant uses a local in-memory inverted index over masked message text.
+Token overlap is weighted with IDF-like scores, then related groups and
+chronological status are used to answer questions. It returns the answer,
+supporting message IDs, group IDs, relevance scores, and an evidence reason.
+If no explicit evidence supports a conclusion, it returns an insufficient-
+evidence answer instead of guessing. The eight supplied demo queries are
+written to `output/assistant_answers.json`.
+
+### Privacy-aware routing
+
+Messages with high-risk credentials or financial/authentication data are
+`blocked`; medium-risk address, phone, ID, or health data are
+`confirmation_required`; messages without a sensitive match are `local`.
+Sensitive values are masked by the existing L1 detector before any display,
+indexing, or output. Routing decisions are written to
+`output/privacy-routing.json`.
+
+### Benchmark and optimization
+
+The optimized component is retrieval: a full-scan token baseline is compared
+with the in-memory inverted index using the supplied demo queries. The report
+records measured average response time, index-term count, and non-empty
+evidence counts in `output/benchmark_report.json`. Timings are device-local
+and should be reported with the Python version and machine used for the demo;
+they are not a universal benchmark.
+
+### L2 generated files
+
+- `output/priority_decisions.json`
+- `output/related_groups.json`
+- `output/privacy-routing.json`
+- `output/assistant_answers.json`
+- `output/benchmark_report.json`
+- `output/l2_summary.json`
+
+The Streamlit UI exposes these as L2 tabs and accepts private uploads for the
+L1, L2, and demo files. No dataset is required in the public repository.
+
 ## Deployment note (dataset privacy)
 
 Per the assignment rules, `data/messages.csv` is **excluded from the public
@@ -208,10 +283,8 @@ demo works without the raw dataset ever being committed or made public.
 
 ## AI-tool usage declaration
 
-This solution was built with the assistance of Claude (Anthropic) as an AI
-pair-programmer: it helped analyze the dataset structure, draft the
-regex rules, and write this documentation. All logic was reviewed,
-tested against the full 900-row dataset, and is understood and can be
-explained line-by-line by the author. No external AI API is called at
-runtime by the pipeline itself — classification, extraction, and
-sensitive-data detection all run locally with no network calls.
+This solution was developed with AI coding assistance for code review,
+implementation suggestions, and documentation drafting. All logic was
+reviewed and executed locally against the supplied L1, L2, and demo files.
+No external AI API is called at runtime: classification, grouping, retrieval,
+privacy routing, and masking run locally with no network calls.

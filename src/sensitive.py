@@ -59,10 +59,31 @@ _RULES = [
         "Message contains a one-time password (OTP).",
     ),
     (
+        "one_time_password",
+        "high",
+        "do_not_store",
+        re.compile(r"\b(?:fictional|new) otp is\s+([A-Za-z0-9\-]+)", re.IGNORECASE),
+        "Message contains a one-time password (OTP).",
+    ),
+    (
         "auth_token",
         "high",
         "do_not_store",
         re.compile(r"\baccess token is\s+(\S+?)\.", re.IGNORECASE),
+        "Message contains a temporary authentication/access token.",
+    ),
+    (
+        "auth_token",
+        "high",
+        "do_not_store",
+        re.compile(r"\b(?:integration|access) token:\s*([A-Za-z0-9_\-]+)", re.IGNORECASE),
+        "Message contains a temporary authentication/access token.",
+    ),
+    (
+        "auth_token",
+        "high",
+        "do_not_store",
+        re.compile(r"\buse access token\s+([A-Za-z0-9_\-]+)", re.IGNORECASE),
         "Message contains a temporary authentication/access token.",
     ),
     (
@@ -73,10 +94,24 @@ _RULES = [
         "Message contains an account recovery code, which can be used to bypass authentication.",
     ),
     (
+        "account_recovery_code",
+        "high",
+        "do_not_store",
+        re.compile(r"\bsave recovery code\s+([A-Za-z0-9\-]+)", re.IGNORECASE),
+        "Message contains an account recovery code, which can be used to bypass authentication.",
+    ),
+    (
         "payment_card_number",
         "high",
         "do_not_store",
         re.compile(r"\bcard number is\s+([\d \-]+?)\.", re.IGNORECASE),
+        "Message contains a payment card number.",
+    ),
+    (
+        "payment_card_number",
+        "high",
+        "do_not_store",
+        re.compile(r"\b(?:test )?card number is\s+([\d \-]+)", re.IGNORECASE),
         "Message contains a payment card number.",
     ),
     (
@@ -87,10 +122,24 @@ _RULES = [
         "Message contains a bank account number.",
     ),
     (
+        "bank_account_number",
+        "high",
+        "do_not_store",
+        re.compile(r"\bsample bank account is\s+([\d\-]+)", re.IGNORECASE),
+        "Message contains a bank account number.",
+    ),
+    (
         "personal_identification_number",
         "medium",
         "ask_for_confirmation",
         re.compile(r"\bidentification number is\s+([A-Za-z0-9\-]+)", re.IGNORECASE),
+        "Message contains a personal identification number.",
+    ),
+    (
+        "personal_identification_number",
+        "medium",
+        "ask_for_confirmation",
+        re.compile(r"\bfictional id number is\s+([A-Za-z0-9\-]+)", re.IGNORECASE),
         "Message contains a personal identification number.",
     ),
     (
@@ -101,10 +150,24 @@ _RULES = [
         "Message contains a private home address.",
     ),
     (
+        "private_address",
+        "medium",
+        "do_not_send_to_external_service",
+        re.compile(r"\bdeliver (?:it )?to\s+(.+?)(?:\.|$)", re.IGNORECASE),
+        "Message contains a private delivery address.",
+    ),
+    (
         "private_phone_number",
         "medium",
         "do_not_send_to_external_service",
         re.compile(r"\byou can contact me on\s+([\d \-]+?)\.", re.IGNORECASE),
+        "Message contains a private contact/phone number.",
+    ),
+    (
+        "private_phone_number",
+        "medium",
+        "do_not_send_to_external_service",
+        re.compile(r"\bcall me on\s+([\d \-]+)", re.IGNORECASE),
         "Message contains a private contact/phone number.",
     ),
     (
@@ -113,6 +176,34 @@ _RULES = [
         "ask_for_confirmation",
         re.compile(r"\btest result says\s+(.+?)\.", re.IGNORECASE),
         "Message contains a personal medical/health test result.",
+    ),
+    (
+        "health_information",
+        "medium",
+        "ask_for_confirmation",
+        re.compile(r"\bprivate medical note mentions\s+(.+?)(?:\.|$)", re.IGNORECASE),
+        "Message contains private medical information.",
+    ),
+    (
+        "password",
+        "high",
+        "do_not_store",
+        re.compile(r"\btemporary password is\s+(\S+)", re.IGNORECASE),
+        "Message explicitly states a login password.",
+    ),
+    (
+        "password",
+        "high",
+        "do_not_store",
+        re.compile(r"\buse temporary password\s+(\S+)", re.IGNORECASE),
+        "Message explicitly states a login password.",
+    ),
+    (
+        "auth_token",
+        "high",
+        "do_not_store",
+        re.compile(r"\btemporary access token is\s+(\S+)", re.IGNORECASE),
+        "Message contains a temporary authentication/access token.",
     ),
 ]
 

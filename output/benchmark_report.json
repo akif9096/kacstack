@@ -1,0 +1,15 @@
+{
+  "query_count": 8,
+  "baseline": {
+    "method": "full scan token overlap",
+    "average_response_ms": 3.3414
+  },
+  "optimized": {
+    "method": "in-memory inverted index with IDF overlap",
+    "average_response_ms": 0.7964,
+    "index_terms": 492
+  },
+  "quality_measure": "number of queries with non-empty evidence",
+  "baseline_non_empty": 7,
+  "optimized_non_empty": 7
+}

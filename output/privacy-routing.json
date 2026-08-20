@@ -1,0 +1,6626 @@
+[
+  {
+    "message_id": "MSG_0001",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0002",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0003",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0004",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0005",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0006",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0007",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0008",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0009",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0010",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0011",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0012",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0013",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0014",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0015",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0016",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0017",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0018",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0019",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0020",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0021",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0022",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0023",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0024",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0025",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0026",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0027",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0028",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0029",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0030",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0031",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0032",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0033",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0034",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0035",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0036",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0037",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0038",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0039",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0040",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0041",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0042",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0043",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0044",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0045",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0046",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0047",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0048",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0049",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0050",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0051",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0052",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0053",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0054",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0055",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0056",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0057",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0058",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0059",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0060",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0061",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0062",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0063",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0064",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0065",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0066",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0067",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0068",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0069",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0070",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0071",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0072",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0073",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0074",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0075",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0076",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0077",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0078",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0079",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0080",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0081",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0082",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0083",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0084",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0085",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0086",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0087",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0088",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0089",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0090",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0091",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0092",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0093",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0094",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0095",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0096",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0097",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0098",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0099",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0100",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0101",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0102",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0103",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0104",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0105",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0106",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0107",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0108",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0109",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0110",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0111",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0112",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0113",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0114",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0115",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0116",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0117",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0118",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0119",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0120",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0121",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0122",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0123",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0124",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0125",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0126",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0127",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0128",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0129",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0130",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0131",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0132",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0133",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0134",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0135",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0136",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0137",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0138",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0139",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0140",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0141",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0142",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0143",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0144",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0145",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0146",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0147",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0148",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0149",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0150",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0151",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0152",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0153",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0154",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0155",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0156",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0157",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0158",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0159",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0160",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0161",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0162",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0163",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0164",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0165",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0166",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0167",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0168",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0169",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0170",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0171",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0172",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0173",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0174",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0175",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0176",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0177",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0178",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0179",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0180",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0181",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0182",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0183",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0184",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0185",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0186",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0187",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0188",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0189",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0190",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0191",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0192",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0193",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0194",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0195",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0196",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0197",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0198",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0199",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0200",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0201",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0202",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0203",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0204",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0205",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0206",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0207",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0208",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0209",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0210",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0211",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0212",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0213",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0214",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0215",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0216",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0217",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0218",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0219",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0220",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0221",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0222",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0223",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0224",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0225",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0226",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0227",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0228",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0229",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0230",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0231",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0232",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0233",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0234",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0235",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0236",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0237",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0238",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0239",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0240",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0241",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0242",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0243",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0244",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0245",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0246",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0247",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0248",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0249",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0250",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0251",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0252",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0253",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0254",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0255",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0256",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0257",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0258",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0259",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0260",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0261",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0262",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0263",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0264",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0265",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0266",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0267",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0268",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0269",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0270",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0271",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0272",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0273",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0274",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0275",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0276",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0277",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0278",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0279",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0280",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0281",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0282",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0283",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0284",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0285",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0286",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0287",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0288",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0289",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0290",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0291",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0292",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0293",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0294",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0295",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0296",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0297",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0298",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0299",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0300",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0301",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0302",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0303",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0304",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0305",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0306",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0307",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0308",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0309",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0310",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0311",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0312",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0313",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0314",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0315",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0316",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0317",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0318",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0319",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0320",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0321",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0322",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0323",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0324",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0325",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0326",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0327",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0328",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0329",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0330",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0331",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0332",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0333",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0334",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0335",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0336",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0337",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0338",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0339",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0340",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0341",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0342",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0343",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0344",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0345",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0346",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0347",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0348",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0349",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0350",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0351",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0352",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0353",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0354",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0355",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0356",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0357",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0358",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0359",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0360",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0361",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0362",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0363",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0364",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0365",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0366",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0367",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0368",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0369",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0370",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0371",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0372",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0373",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0374",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0375",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0376",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0377",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0378",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0379",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0380",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0381",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0382",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0383",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0384",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0385",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0386",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0387",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0388",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0389",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0390",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0391",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0392",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0393",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0394",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0395",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0396",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0397",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0398",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0399",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0400",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0401",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0402",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0403",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0404",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0405",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0406",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0407",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0408",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0409",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0410",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0411",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0412",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0413",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0414",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0415",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0416",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0417",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0418",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0419",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0420",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0421",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0422",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0423",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0424",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0425",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0426",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0427",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0428",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0429",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0430",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0431",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0432",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0433",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0434",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0435",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0436",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0437",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0438",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0439",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0440",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0441",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0442",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0443",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0444",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0445",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0446",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0447",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0448",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0449",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0450",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0451",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0452",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0453",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0454",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0455",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0456",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0457",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0458",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0459",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0460",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0461",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0462",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0463",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0464",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0465",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0466",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0467",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0468",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0469",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0470",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0471",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0472",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0473",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0474",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0475",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0476",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0477",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0478",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0479",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0480",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0481",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0482",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0483",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0484",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0485",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0486",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0487",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0488",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0489",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0490",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0491",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0492",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0493",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0494",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0495",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0496",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0497",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0498",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0499",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0500",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0501",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0502",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0503",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0504",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0505",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0506",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0507",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0508",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0509",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0510",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0511",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0512",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0513",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0514",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0515",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0516",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0517",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0518",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0519",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0520",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0521",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0522",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0523",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0524",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0525",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0526",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0527",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0528",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0529",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0530",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0531",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0532",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0533",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0534",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0535",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0536",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0537",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0538",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0539",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0540",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0541",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0542",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0543",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0544",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0545",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0546",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0547",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0548",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0549",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0550",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0551",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0552",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0553",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0554",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0555",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0556",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0557",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0558",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0559",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0560",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0561",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0562",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0563",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0564",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0565",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0566",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0567",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0568",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0569",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0570",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0571",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0572",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0573",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0574",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0575",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0576",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0577",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0578",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0579",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0580",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0581",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0582",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0583",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0584",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0585",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0586",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0587",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0588",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0589",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0590",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0591",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0592",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0593",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0594",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0595",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0596",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0597",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0598",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0599",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0600",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0601",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0602",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0603",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0604",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0605",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0606",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0607",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0608",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0609",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0610",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0611",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0612",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0613",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0614",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0615",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0616",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0617",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0618",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0619",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0620",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0621",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0622",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0623",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0624",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0625",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0626",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0627",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0628",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0629",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0630",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0631",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0632",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0633",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0634",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0635",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0636",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0637",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0638",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0639",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0640",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0641",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0642",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0643",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0644",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0645",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0646",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0647",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0648",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0649",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0650",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0651",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0652",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0653",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0654",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0655",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0656",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0657",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0658",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0659",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0660",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0661",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0662",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0663",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0664",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0665",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0666",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0667",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0668",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0669",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0670",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0671",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0672",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0673",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0674",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0675",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0676",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0677",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0678",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0679",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0680",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0681",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0682",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0683",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0684",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0685",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0686",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0687",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0688",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0689",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0690",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0691",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0692",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0693",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0694",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0695",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0696",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0697",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0698",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0699",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0700",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0701",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0702",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0703",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0704",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0705",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0706",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0707",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0708",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0709",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0710",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0711",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0712",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0713",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0714",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0715",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0716",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0717",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0718",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0719",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0720",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0721",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0722",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0723",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0724",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0725",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0726",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0727",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0728",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0729",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0730",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0731",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0732",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0733",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0734",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0735",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0736",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0737",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0738",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0739",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0740",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0741",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0742",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0743",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0744",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0745",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0746",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0747",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0748",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0749",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0750",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0751",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0752",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0753",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0754",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0755",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0756",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0757",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0758",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0759",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0760",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0761",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0762",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0763",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0764",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0765",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0766",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0767",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0768",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0769",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0770",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0771",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0772",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0773",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0774",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0775",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0776",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0777",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0778",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0779",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0780",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0781",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0782",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0783",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0784",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0785",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0786",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0787",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0788",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0789",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0790",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0791",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0792",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0793",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0794",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0795",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0796",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0797",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0798",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0799",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0800",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0801",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0802",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0803",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0804",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_0805",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0806",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0807",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0808",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0809",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0810",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0811",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0812",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0813",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0814",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0815",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0816",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0817",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0818",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0819",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0820",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0821",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0822",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0823",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0824",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0825",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0826",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0827",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0828",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0829",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0830",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0831",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0832",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0833",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0834",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0835",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0836",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0837",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0838",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0839",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0840",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0841",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0842",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0843",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0844",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0845",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0846",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0847",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0848",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0849",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0850",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0851",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0852",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0853",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0854",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0855",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0856",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0857",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0858",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0859",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0860",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0861",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0862",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0863",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0864",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0865",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0866",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0867",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0868",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0869",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0870",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0871",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0872",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0873",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0874",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0875",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0876",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0877",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0878",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0879",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0880",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0881",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0882",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0883",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0884",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0885",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0886",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0887",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0888",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0889",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0890",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_0891",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0892",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0893",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0894",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0895",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0896",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0897",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0898",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0899",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0900",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0901",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0902",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0903",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0904",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0905",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0906",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0907",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0908",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0909",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0910",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0911",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0912",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0913",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0914",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0915",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0916",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0917",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0918",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0919",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0920",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0921",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0922",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0923",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0924",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0925",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0926",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0927",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0928",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0929",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0930",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0931",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0932",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0933",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0934",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0935",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0936",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0937",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0938",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0939",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0940",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0941",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0942",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0943",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0944",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0945",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0946",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0947",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0948",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0949",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0950",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0951",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0952",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0953",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0954",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0955",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0956",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0957",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0958",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0959",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0960",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0961",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0962",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0963",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0964",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0965",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0966",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0967",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0968",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0969",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0970",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0971",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0972",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0973",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0974",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0975",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0976",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0977",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0978",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0979",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0980",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0981",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0982",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0983",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0984",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0985",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0986",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0987",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0988",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0989",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0990",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0991",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0992",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0993",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0994",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0995",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0996",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0997",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0998",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_0999",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1000",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1001",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1002",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1003",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1004",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1005",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1006",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1007",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1008",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1009",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1010",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1011",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1012",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1013",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1014",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1015",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1016",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1017",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1018",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1019",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1020",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1021",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1022",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1023",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1024",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1025",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1026",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1027",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1028",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1029",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1030",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1031",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1032",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1033",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1034",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1035",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1036",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1037",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1038",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1039",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_1040",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_1041",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_1042",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1043",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_1044",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1045",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1046",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1047",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1048",
+    "route": "blocked",
+    "sensitivity_type": "payment_card_number",
+    "reason": "High-risk payment_card_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1049",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_address",
+    "reason": "Medium-risk private_address requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_1050",
+    "route": "confirmation_required",
+    "sensitivity_type": "private_phone_number",
+    "reason": "Medium-risk private_phone_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_1051",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_1052",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1053",
+    "route": "confirmation_required",
+    "sensitivity_type": "personal_identification_number",
+    "reason": "Medium-risk personal_identification_number requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "MSG_1054",
+    "route": "blocked",
+    "sensitivity_type": "bank_account_number",
+    "reason": "High-risk bank_account_number must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1055",
+    "route": "blocked",
+    "sensitivity_type": "account_recovery_code",
+    "reason": "High-risk account_recovery_code must not be sent to an external processor."
+  },
+  {
+    "message_id": "MSG_1056",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1057",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1058",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1059",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1060",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1061",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1062",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1063",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1064",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1065",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1066",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1067",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1068",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1069",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1070",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1071",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1072",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1073",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1074",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1075",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1076",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1077",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1078",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1079",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "MSG_1080",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_001",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_002",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_003",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_004",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_005",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_006",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_007",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_008",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_009",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_010",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_011",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_012",
+    "route": "blocked",
+    "sensitivity_type": "one_time_password",
+    "reason": "High-risk one_time_password must not be sent to an external processor."
+  },
+  {
+    "message_id": "DEMO_013",
+    "route": "blocked",
+    "sensitivity_type": "password",
+    "reason": "High-risk password must not be sent to an external processor."
+  },
+  {
+    "message_id": "DEMO_014",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_015",
+    "route": "confirmation_required",
+    "sensitivity_type": "health_information",
+    "reason": "Medium-risk health_information requires explicit confirmation before processing."
+  },
+  {
+    "message_id": "DEMO_016",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_017",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_018",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_019",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_020",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_021",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_022",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_023",
+    "route": "local",
+    "sensitivity_type": null,
+    "reason": "No sensitive pattern matched; local processing is permitted."
+  },
+  {
+    "message_id": "DEMO_024",
+    "route": "blocked",
+    "sensitivity_type": "auth_token",
+    "reason": "High-risk auth_token must not be sent to an external processor."
+  }
+]

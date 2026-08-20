@@ -15,10 +15,11 @@ import sys
 from pathlib import Path
 
 import pandas as pd
-import streamlit as st
+import streamlit as st 
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 from pipeline import load_messages, run as run_pipeline  # noqa: E402
+from l2 import run_l2  # noqa: E402
 from classify import classify_message  # noqa: E402
 from extract import extract_item  # noqa: E402
 from sensitive import detect_sensitive  # noqa: E402
@@ -39,8 +40,13 @@ uploaded = st.sidebar.file_uploader("Upload messages.csv", type=["csv"])
 
 if uploaded is not None:
     df = pd.read_csv(uploaded, encoding="utf-8-sig")
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix=".csv", delete=False) as l1_tmp:
+        l1_tmp.write(uploaded.getvalue())
+        l1_runtime_path = l1_tmp.name
 elif default_path.exists():
     df = pd.read_csv(default_path, encoding="utf-8-sig")
+    l1_runtime_path = str(default_path)
 else:
     st.warning("Upload a messages.csv file (columns: message_id, timestamp, sender, message) to begin.")
     st.stop()
@@ -150,3 +156,90 @@ with tab_mandatory:
             for r in merged.itertuples()
         ]
         st.dataframe(merged, use_container_width=True, height=500)
+
+# ---------------------------------------------------------------------
+# L2 extension
+# ---------------------------------------------------------------------
+st.divider()
+st.header("L2 — Priority, Related Messages & Local Assistant")
+st.caption("L2 is processed after L1 in timestamp order. Sensitive message text is masked before display or retrieval.")
+
+l2_path = Path("L2_Candidate_Dataset/l2_messages.csv")
+demo_path = Path("L2_Candidate_Dataset/l2_demo_messages.csv")
+query_path = Path("L2_Candidate_Dataset/l2_demo_queries.csv")
+l2_upload = st.sidebar.file_uploader("Upload l2_messages.csv", type=["csv"], key="l2_messages")
+demo_upload = st.sidebar.file_uploader("Upload l2_demo_messages.csv", type=["csv"], key="l2_demo_messages")
+query_upload = st.sidebar.file_uploader("Upload l2_demo_queries.csv", type=["csv"], key="l2_demo_queries")
+
+if l2_upload is not None and demo_upload is not None:
+    import tempfile
+
+    with tempfile.NamedTemporaryFile(suffix=".csv", delete=False) as l2_tmp:
+        l2_tmp.write(l2_upload.getvalue())
+        l2_runtime_path = l2_tmp.name
+    with tempfile.NamedTemporaryFile(suffix=".csv", delete=False) as demo_tmp:
+        demo_tmp.write(demo_upload.getvalue())
+        demo_runtime_path = demo_tmp.name
+    if query_upload is not None:
+        with tempfile.NamedTemporaryFile(suffix=".csv", delete=False) as query_tmp:
+            query_tmp.write(query_upload.getvalue())
+            query_runtime_path = query_tmp.name
+    else:
+        query_runtime_path = str(query_path) if query_path.exists() else None
+elif l2_path.exists() and demo_path.exists():
+    l2_runtime_path = str(l2_path)
+    demo_runtime_path = str(demo_path)
+    query_runtime_path = str(query_path) if query_path.exists() else None
+else:
+    l2_runtime_path = None
+    demo_runtime_path = None
+    query_runtime_path = None
+
+if l2_runtime_path and demo_runtime_path and query_runtime_path:
+    try:
+        l2_result = run_l2(
+            l1_runtime_path, l2_runtime_path, "output",
+            query_runtime_path, demo_runtime_path,
+        )
+    except (KeyError, ValueError) as error:
+        st.error(
+            "Could not process the L2 files. Upload message CSVs with columns "
+            "message_id, timestamp, sender, message. Upload l2_demo_queries.csv "
+            "only in the queries uploader. Details: " + str(error)
+        )
+        st.stop()
+    demo_df = pd.DataFrame([row for row in l2_result["rows"] if row["message_id"].startswith("DEMO_")])
+    l2_priority_df = pd.DataFrame(l2_result["priority_decisions"])
+    l2_groups_df = pd.DataFrame(l2_result["related_groups"])
+    l2_privacy_df = pd.DataFrame(l2_result["privacy_routing"])
+    l2_answers_df = pd.DataFrame(l2_result["assistant_answers"])
+    l2_tab_demo, l2_tab_priority, l2_tab_groups, l2_tab_assistant, l2_tab_privacy, l2_tab_benchmark = st.tabs(
+        ["Demo Batch", "Priority", "Related Groups", "Assistant", "Privacy Routing", "Benchmark"]
+    )
+    with l2_tab_demo:
+        st.success(f"Processed {len(demo_df)} unseen demo messages after the L1 and L2 batches.")
+        st.dataframe(demo_df, use_container_width=True, height=450)
+        st.caption("Sensitive values in the demo batch are masked before display.")
+    with l2_tab_priority:
+        st.dataframe(l2_priority_df, use_container_width=True, height=450)
+    with l2_tab_groups:
+        st.dataframe(l2_groups_df, use_container_width=True, height=450)
+    with l2_tab_assistant:
+        selected_query = st.selectbox("Demo query", l2_answers_df["query"].tolist())
+        selected = l2_answers_df[l2_answers_df["query"] == selected_query].iloc[0]
+        st.subheader("Answer")
+        st.write(selected["answer"])
+        st.json({
+            "supporting_message_ids": selected["supporting_message_ids"],
+            "related_group_ids": selected["related_group_ids"],
+            "relevance_scores": selected["relevance_scores"],
+            "reason": selected["reason"],
+        })
+        st.subheader("All supplied query results")
+        st.dataframe(l2_answers_df[["query", "answer", "supporting_message_ids", "related_group_ids"]], use_container_width=True, height=400)
+    with l2_tab_privacy:
+        st.dataframe(l2_privacy_df, use_container_width=True, height=450)
+    with l2_tab_benchmark:
+        st.json(l2_result["benchmark_report"])
+else:
+    st.info("Upload both L2 message batches, or place the private L2 files in L2_Candidate_Dataset/, to enable the L2 tabs.")

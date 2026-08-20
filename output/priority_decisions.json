@@ -1,0 +1,5527 @@
+[
+  {
+    "message_id": "MSG_0001",
+    "item_id": "EVENT_0001",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0002",
+    "item_id": "TASK_0002",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0003",
+    "item_id": "EVENT_0003",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0007",
+    "item_id": "TASK_0004",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0010",
+    "item_id": "TASK_0005",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0011",
+    "item_id": "EVENT_0006",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0017",
+    "item_id": "TASK_0007",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0019",
+    "item_id": "TASK_0008",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0023",
+    "item_id": "EVENT_0009",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0027",
+    "item_id": "TASK_0010",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0028",
+    "item_id": "TASK_0011",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0031",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0032",
+    "item_id": "TASK_0013",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0034",
+    "item_id": "EVENT_0006",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0035",
+    "item_id": "TASK_0014",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0036",
+    "item_id": "EVENT_0015",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0037",
+    "item_id": "EVENT_0016",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0038",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0041",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0042",
+    "item_id": "EVENT_0018",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0043",
+    "item_id": "EVENT_0019",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0044",
+    "item_id": "TASK_0020",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0045",
+    "item_id": "TASK_0014",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0046",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0049",
+    "item_id": "EVENT_0022",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0051",
+    "item_id": "EVENT_0023",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0054",
+    "item_id": "EVENT_0024",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0055",
+    "item_id": "EVENT_0018",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0056",
+    "item_id": "TASK_0025",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0058",
+    "item_id": "TASK_0002",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0060",
+    "item_id": "TASK_0014",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0062",
+    "item_id": "EVENT_0026",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0063",
+    "item_id": "TASK_0007",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0065",
+    "item_id": "TASK_0011",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0066",
+    "item_id": "EVENT_0027",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0067",
+    "item_id": "EVENT_0026",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0072",
+    "item_id": "TASK_0007",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0077",
+    "item_id": "EVENT_0022",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0083",
+    "item_id": "TASK_0007",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0088",
+    "item_id": "TASK_0028",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0089",
+    "item_id": "TASK_0021",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0097",
+    "item_id": "EVENT_0029",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0098",
+    "item_id": "EVENT_0030",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0100",
+    "item_id": "EVENT_0031",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0101",
+    "item_id": "TASK_0011",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0102",
+    "item_id": "TASK_0032",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0103",
+    "item_id": "EVENT_0033",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0110",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0111",
+    "item_id": "TASK_0008",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0112",
+    "item_id": "TASK_0032",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0113",
+    "item_id": "TASK_0034",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0114",
+    "item_id": "TASK_0020",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0115",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0119",
+    "item_id": "TASK_0035",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0121",
+    "item_id": "TASK_0036",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0122",
+    "item_id": "EVENT_0037",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0123",
+    "item_id": "EVENT_0038",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0124",
+    "item_id": "EVENT_0039",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0127",
+    "item_id": "EVENT_0040",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0129",
+    "item_id": "EVENT_0041",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0131",
+    "item_id": "EVENT_0027",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0133",
+    "item_id": "EVENT_0042",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0135",
+    "item_id": "EVENT_0043",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0136",
+    "item_id": "TASK_0034",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0138",
+    "item_id": "EVENT_0022",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0139",
+    "item_id": "TASK_0012",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0144",
+    "item_id": "TASK_0021",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0145",
+    "item_id": "TASK_0020",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0147",
+    "item_id": "TASK_0034",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0150",
+    "item_id": "TASK_0021",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0151",
+    "item_id": "EVENT_0027",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0153",
+    "item_id": "TASK_0028",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0154",
+    "item_id": "EVENT_0044",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0156",
+    "item_id": "EVENT_0045",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0157",
+    "item_id": "TASK_0046",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0160",
+    "item_id": "TASK_0047",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0162",
+    "item_id": "EVENT_0015",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0163",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0168",
+    "item_id": "EVENT_0026",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0169",
+    "item_id": "EVENT_0048",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0170",
+    "item_id": "TASK_0049",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0171",
+    "item_id": "TASK_0010",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0173",
+    "item_id": "TASK_0008",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0175",
+    "item_id": "TASK_0008",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0177",
+    "item_id": "EVENT_0050",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0178",
+    "item_id": "TASK_0007",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0184",
+    "item_id": "EVENT_0051",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0190",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0193",
+    "item_id": "TASK_0052",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0195",
+    "item_id": "TASK_0010",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0198",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0201",
+    "item_id": "EVENT_0053",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0203",
+    "item_id": "TASK_0034",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0207",
+    "item_id": "EVENT_0054",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0208",
+    "item_id": "TASK_0047",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0209",
+    "item_id": "EVENT_0055",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0210",
+    "item_id": "TASK_0028",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0213",
+    "item_id": "EVENT_0056",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0215",
+    "item_id": "TASK_0002",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0216",
+    "item_id": "EVENT_0027",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0217",
+    "item_id": "EVENT_0057",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0218",
+    "item_id": "EVENT_0058",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0219",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0220",
+    "item_id": "TASK_0010",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "important_prefix",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0221",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0222",
+    "item_id": "EVENT_0006",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0223",
+    "item_id": "EVENT_0015",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0226",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0231",
+    "item_id": "TASK_0032",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0232",
+    "item_id": "TASK_0007",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0244",
+    "item_id": "EVENT_0026",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0245",
+    "item_id": "TASK_0020",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0249",
+    "item_id": "EVENT_0059",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0251",
+    "item_id": "TASK_0021",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0252",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0255",
+    "item_id": "EVENT_0006",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0258",
+    "item_id": "EVENT_0018",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0265",
+    "item_id": "TASK_0005",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0268",
+    "item_id": "EVENT_0061",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0269",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0271",
+    "item_id": "EVENT_0062",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0275",
+    "item_id": "EVENT_0063",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0278",
+    "item_id": "EVENT_0064",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0280",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0282",
+    "item_id": "EVENT_0033",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0283",
+    "item_id": "TASK_0021",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0287",
+    "item_id": "TASK_0004",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0289",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0293",
+    "item_id": "EVENT_0062",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0294",
+    "item_id": "EVENT_0065",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0300",
+    "item_id": "TASK_0012",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0301",
+    "item_id": "TASK_0004",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0302",
+    "item_id": "EVENT_0018",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0306",
+    "item_id": "TASK_0008",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0307",
+    "item_id": "TASK_0032",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0309",
+    "item_id": "TASK_0011",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0310",
+    "item_id": "TASK_0066",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0311",
+    "item_id": "EVENT_0015",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0312",
+    "item_id": "TASK_0060",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0314",
+    "item_id": "TASK_0010",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0316",
+    "item_id": "EVENT_0033",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0317",
+    "item_id": "TASK_0032",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0323",
+    "item_id": "TASK_0067",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0327",
+    "item_id": "EVENT_0068",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0330",
+    "item_id": "EVENT_0026",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0331",
+    "item_id": "TASK_0014",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0334",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0335",
+    "item_id": "TASK_0010",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0338",
+    "item_id": "EVENT_0022",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0339",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0340",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0342",
+    "item_id": "EVENT_0022",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0345",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0350",
+    "item_id": "EVENT_0069",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0354",
+    "item_id": "EVENT_0070",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0356",
+    "item_id": "EVENT_0018",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0357",
+    "item_id": "EVENT_0027",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0358",
+    "item_id": "TASK_0035",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0359",
+    "item_id": "EVENT_0033",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0360",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0361",
+    "item_id": "TASK_0034",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0363",
+    "item_id": "EVENT_0062",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0365",
+    "item_id": "TASK_0004",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0366",
+    "item_id": "TASK_0004",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0368",
+    "item_id": "TASK_0011",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0369",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0377",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0378",
+    "item_id": "EVENT_0006",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0379",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0382",
+    "item_id": "EVENT_0027",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0384",
+    "item_id": "EVENT_0068",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0386",
+    "item_id": "TASK_0071",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0393",
+    "item_id": "TASK_0072",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0394",
+    "item_id": "TASK_0011",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0396",
+    "item_id": "TASK_0020",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0398",
+    "item_id": "TASK_0014",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0401",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0405",
+    "item_id": "EVENT_0073",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0407",
+    "item_id": "TASK_0032",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0410",
+    "item_id": "TASK_0074",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0412",
+    "item_id": "TASK_0012",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0413",
+    "item_id": "EVENT_0033",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0414",
+    "item_id": "EVENT_0062",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0417",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0418",
+    "item_id": "TASK_0004",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0420",
+    "item_id": "TASK_0014",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0422",
+    "item_id": "TASK_0020",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0423",
+    "item_id": "EVENT_0022",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0424",
+    "item_id": "EVENT_0075",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0425",
+    "item_id": "TASK_0008",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0427",
+    "item_id": "EVENT_0027",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0430",
+    "item_id": "EVENT_0006",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0435",
+    "item_id": "EVENT_0076",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0438",
+    "item_id": "TASK_0077",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0444",
+    "item_id": "EVENT_0078",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0445",
+    "item_id": "EVENT_0033",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0449",
+    "item_id": "EVENT_0026",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0450",
+    "item_id": "EVENT_0068",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0451",
+    "item_id": "TASK_0004",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0455",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0456",
+    "item_id": "EVENT_0018",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0457",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0458",
+    "item_id": "EVENT_0079",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0462",
+    "item_id": "EVENT_0080",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0465",
+    "item_id": "EVENT_0081",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0467",
+    "item_id": "TASK_0008",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0468",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0473",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0479",
+    "item_id": "EVENT_0082",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0480",
+    "item_id": "TASK_0010",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0481",
+    "item_id": "TASK_0002",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0483",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0484",
+    "item_id": "EVENT_0083",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0485",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0486",
+    "item_id": "TASK_0084",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0487",
+    "item_id": "TASK_0002",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0488",
+    "item_id": "EVENT_0085",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0492",
+    "item_id": "TASK_0086",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0493",
+    "item_id": "EVENT_0087",
+    "priority": "high",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "important_prefix",
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0495",
+    "item_id": "TASK_0088",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0498",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0502",
+    "item_id": "EVENT_0089",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0503",
+    "item_id": "TASK_0021",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0505",
+    "item_id": "TASK_0090",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0508",
+    "item_id": "EVENT_0015",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0511",
+    "item_id": "EVENT_0091",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0512",
+    "item_id": "TASK_0032",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0513",
+    "item_id": "TASK_0034",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0515",
+    "item_id": "TASK_0007",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0517",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0519",
+    "item_id": "EVENT_0068",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0524",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0526",
+    "item_id": "EVENT_0092",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0527",
+    "item_id": "TASK_0010",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0530",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0531",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0536",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0537",
+    "item_id": "TASK_0008",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0546",
+    "item_id": "TASK_0014",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0547",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0549",
+    "item_id": "EVENT_0015",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0551",
+    "item_id": "TASK_0014",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0552",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0553",
+    "item_id": "TASK_0007",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0554",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0556",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0557",
+    "item_id": "TASK_0010",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0559",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0561",
+    "item_id": "TASK_0034",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0565",
+    "item_id": "EVENT_0062",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0566",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0569",
+    "item_id": "TASK_0002",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0574",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0577",
+    "item_id": "TASK_0020",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0578",
+    "item_id": "TASK_0002",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0579",
+    "item_id": "EVENT_0033",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0580",
+    "item_id": "TASK_0017",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "important_prefix"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0584",
+    "item_id": "EVENT_0093",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0585",
+    "item_id": "TASK_0014",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0588",
+    "item_id": "EVENT_0018",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0590",
+    "item_id": "EVENT_0094",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0592",
+    "item_id": "EVENT_0095",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0600",
+    "item_id": "EVENT_0068",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0601",
+    "item_id": "EVENT_0096",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0602",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0603",
+    "item_id": "EVENT_0097",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0605",
+    "item_id": "TASK_0011",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0606",
+    "item_id": "EVENT_0022",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0607",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0612",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0614",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0615",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0616",
+    "item_id": "EVENT_0062",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0617",
+    "item_id": "TASK_0010",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0618",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0619",
+    "item_id": "EVENT_0022",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0620",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0621",
+    "item_id": "TASK_0002",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0622",
+    "item_id": "TASK_0012",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0623",
+    "item_id": "EVENT_0015",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0624",
+    "item_id": "TASK_0014",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0628",
+    "item_id": "EVENT_0026",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0630",
+    "item_id": "EVENT_0033",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0631",
+    "item_id": "EVENT_0098",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0633",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0634",
+    "item_id": "TASK_0099",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "important_prefix"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0635",
+    "item_id": "EVENT_0100",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0637",
+    "item_id": "EVENT_0101",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0638",
+    "item_id": "TASK_0007",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0639",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0640",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0643",
+    "item_id": "EVENT_0102",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0645",
+    "item_id": "EVENT_0103",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0646",
+    "item_id": "EVENT_0104",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0652",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0653",
+    "item_id": "TASK_0002",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0654",
+    "item_id": "TASK_0105",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "important_prefix"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0656",
+    "item_id": "TASK_0012",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0657",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0658",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0659",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0660",
+    "item_id": "EVENT_0006",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0662",
+    "item_id": "TASK_0032",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0664",
+    "item_id": "EVENT_0106",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0667",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0668",
+    "item_id": "EVENT_0107",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0670",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0673",
+    "item_id": "EVENT_0108",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0674",
+    "item_id": "EVENT_0027",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0683",
+    "item_id": "EVENT_0006",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0688",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0690",
+    "item_id": "TASK_0034",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0693",
+    "item_id": "EVENT_0027",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0694",
+    "item_id": "TASK_0020",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0697",
+    "item_id": "EVENT_0109",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0706",
+    "item_id": "EVENT_0015",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0707",
+    "item_id": "EVENT_0022",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0708",
+    "item_id": "TASK_0012",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0711",
+    "item_id": "EVENT_0110",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0716",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0717",
+    "item_id": "TASK_0111",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0719",
+    "item_id": "EVENT_0112",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0720",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0722",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0725",
+    "item_id": "TASK_0032",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0730",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0736",
+    "item_id": "TASK_0012",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0740",
+    "item_id": "TASK_0007",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0743",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0744",
+    "item_id": "EVENT_0113",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0745",
+    "item_id": "EVENT_0026",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0747",
+    "item_id": "EVENT_0026",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0754",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0757",
+    "item_id": "TASK_0021",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0759",
+    "item_id": "EVENT_0022",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0761",
+    "item_id": "TASK_0013",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0770",
+    "item_id": "EVENT_0114",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0775",
+    "item_id": "TASK_0115",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0776",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0779",
+    "item_id": "TASK_0004",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0780",
+    "item_id": "TASK_0032",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0783",
+    "item_id": "TASK_0008",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0784",
+    "item_id": "TASK_0004",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0787",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0788",
+    "item_id": "EVENT_0018",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0789",
+    "item_id": "EVENT_0116",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0792",
+    "item_id": "EVENT_0027",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0793",
+    "item_id": "EVENT_0015",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0795",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0797",
+    "item_id": "EVENT_0117",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0798",
+    "item_id": "EVENT_0068",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0799",
+    "item_id": "TASK_0011",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0800",
+    "item_id": "EVENT_0062",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0801",
+    "item_id": "EVENT_0118",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "scheduled_event"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0809",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0810",
+    "item_id": "EVENT_0062",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0811",
+    "item_id": "TASK_0119",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0814",
+    "item_id": "TASK_0020",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0815",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0816",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0819",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0821",
+    "item_id": "EVENT_0120",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0822",
+    "item_id": "EVENT_0121",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0823",
+    "item_id": "EVENT_0122",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0824",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0825",
+    "item_id": "TASK_0123",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0826",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0827",
+    "item_id": "TASK_0124",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0829",
+    "item_id": "TASK_0011",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0831",
+    "item_id": "EVENT_0033",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0837",
+    "item_id": "EVENT_0033",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0840",
+    "item_id": "EVENT_0125",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0841",
+    "item_id": "EVENT_0006",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0845",
+    "item_id": "EVENT_0126",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0847",
+    "item_id": "EVENT_0006",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0849",
+    "item_id": "EVENT_0062",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0850",
+    "item_id": "TASK_0034",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0851",
+    "item_id": "TASK_0034",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0853",
+    "item_id": "TASK_0004",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0859",
+    "item_id": "TASK_0127",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0860",
+    "item_id": "EVENT_0068",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0861",
+    "item_id": "EVENT_0128",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0862",
+    "item_id": "TASK_0011",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0864",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0865",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0866",
+    "item_id": "EVENT_0129",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0868",
+    "item_id": "EVENT_0018",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0870",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0871",
+    "item_id": "EVENT_0130",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0873",
+    "item_id": "EVENT_0015",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0877",
+    "item_id": "EVENT_0068",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0878",
+    "item_id": "EVENT_0018",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0882",
+    "item_id": "EVENT_0068",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0883",
+    "item_id": "TASK_0008",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0884",
+    "item_id": "TASK_0012",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0886",
+    "item_id": "EVENT_0131",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "scheduled_event",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0888",
+    "item_id": "TASK_0123",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_0893",
+    "item_id": "TASK_0002",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0894",
+    "item_id": "EVENT_0062",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "important_prefix",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0895",
+    "item_id": "EVENT_0026",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0898",
+    "item_id": "TASK_0020",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0900",
+    "item_id": "EVENT_0068",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0902",
+    "item_id": "TASK_0004",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0903",
+    "item_id": "TASK_0005",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0905",
+    "item_id": "TASK_0008",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0906",
+    "item_id": "TASK_0010",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0908",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0909",
+    "item_id": "TASK_0013",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0911",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0912",
+    "item_id": "TASK_0020",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0913",
+    "item_id": "TASK_0014",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0914",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0915",
+    "item_id": "TASK_0002",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0916",
+    "item_id": "TASK_0014",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0917",
+    "item_id": "TASK_0007",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0918",
+    "item_id": "TASK_0011",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0919",
+    "item_id": "TASK_0007",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0920",
+    "item_id": "TASK_0007",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0921",
+    "item_id": "TASK_0002",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0923",
+    "item_id": "TASK_0005",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0924",
+    "item_id": "TASK_0007",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0926",
+    "item_id": "TASK_0010",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0927",
+    "item_id": "TASK_0011",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0929",
+    "item_id": "TASK_0013",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0930",
+    "item_id": "TASK_0014",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0931",
+    "item_id": "TASK_0028",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0932",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0933",
+    "item_id": "TASK_0011",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0934",
+    "item_id": "TASK_0032",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0935",
+    "item_id": "TASK_0008",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0936",
+    "item_id": "TASK_0032",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0937",
+    "item_id": "TASK_0034",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0938",
+    "item_id": "TASK_0020",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0939",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0940",
+    "item_id": "TASK_0035",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0941",
+    "item_id": "TASK_0034",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0942",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0943",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0944",
+    "item_id": "TASK_0020",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0945",
+    "item_id": "TASK_0034",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0946",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0947",
+    "item_id": "TASK_0028",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0948",
+    "item_id": "TASK_0046",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0949",
+    "item_id": "TASK_0047",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_completed"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0950",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0951",
+    "item_id": "TASK_0132",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0952",
+    "item_id": "TASK_0133",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0953",
+    "item_id": "EVENT_0006",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0954",
+    "item_id": "TASK_0134",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0955",
+    "item_id": "EVENT_0006",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0956",
+    "item_id": "EVENT_0015",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0957",
+    "item_id": "EVENT_0018",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0958",
+    "item_id": "TASK_0132",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0959",
+    "item_id": "EVENT_0022",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0960",
+    "item_id": "TASK_0135",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0961",
+    "item_id": "EVENT_0018",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0962",
+    "item_id": "EVENT_0026",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0963",
+    "item_id": "EVENT_0027",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0964",
+    "item_id": "EVENT_0026",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0965",
+    "item_id": "EVENT_0022",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0966",
+    "item_id": "TASK_0136",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0967",
+    "item_id": "TASK_0137",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0968",
+    "item_id": "EVENT_0033",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0969",
+    "item_id": "TASK_0133",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0970",
+    "item_id": "TASK_0136",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0971",
+    "item_id": "TASK_0049",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0972",
+    "item_id": "TASK_0010",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0973",
+    "item_id": "TASK_0008",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0974",
+    "item_id": "TASK_0008",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0975",
+    "item_id": "TASK_0007",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0976",
+    "item_id": "TASK_0010",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0977",
+    "item_id": "TASK_0034",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0978",
+    "item_id": "TASK_0047",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0979",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0980",
+    "item_id": "TASK_0002",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0981",
+    "item_id": "TASK_0035",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0982",
+    "item_id": "TASK_0010",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0983",
+    "item_id": "TASK_0028",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0984",
+    "item_id": "TASK_0046",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0985",
+    "item_id": "TASK_0032",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0986",
+    "item_id": "TASK_0007",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0987",
+    "item_id": "TASK_0020",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0988",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0989",
+    "item_id": "TASK_0060",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue",
+      "urgent_language"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_0990",
+    "item_id": "TASK_0005",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_overdue"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0992",
+    "item_id": "TASK_0049",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0993",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0994",
+    "item_id": "TASK_0004",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0996",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_0997",
+    "item_id": "TASK_0004",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1001",
+    "item_id": "TASK_0060",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1002",
+    "item_id": "TASK_0010",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1007",
+    "item_id": "TASK_0049",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1008",
+    "item_id": "TASK_0021",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1009",
+    "item_id": "TASK_0004",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1010",
+    "item_id": "TASK_0028",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1011",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1012",
+    "item_id": "TASK_0004",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "response_required"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1015",
+    "item_id": "TASK_0011",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1016",
+    "item_id": "EVENT_0138",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1017",
+    "item_id": "TASK_0139",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1018",
+    "item_id": "TASK_0140",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1019",
+    "item_id": "TASK_0141",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1020",
+    "item_id": "EVENT_0142",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1021",
+    "item_id": "TASK_0143",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1022",
+    "item_id": "TASK_0144",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1023",
+    "item_id": "TASK_0145",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1024",
+    "item_id": "EVENT_0146",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1025",
+    "item_id": "TASK_0147",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1026",
+    "item_id": "EVENT_0138",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1027",
+    "item_id": "TASK_0139",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1028",
+    "item_id": "TASK_0140",
+    "priority": "high",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_today_or_tomorrow",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1029",
+    "item_id": "TASK_0141",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1030",
+    "item_id": "EVENT_0142",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1031",
+    "item_id": "TASK_0143",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1032",
+    "item_id": "TASK_0144",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "MSG_1033",
+    "item_id": "TASK_0145",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1034",
+    "item_id": "EVENT_0146",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1035",
+    "item_id": "TASK_0147",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1040",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "sensitive_content"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1050",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "sensitive_content"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "MSG_1057",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "response_required",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_1061",
+    "item_id": "TASK_0123",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_1062",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "response_required",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_1066",
+    "item_id": "TASK_0123",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "MSG_1067",
+    "item_id": "TASK_0017",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "response_required",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "DEMO_001",
+    "item_id": "TASK_0010",
+    "priority": "critical",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "urgent_language",
+      "response_required"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "DEMO_002",
+    "item_id": "TASK_0011",
+    "priority": "medium",
+    "reason": "The item is completed; the state signal overrides active-work urgency.",
+    "signals": [
+      "response_required",
+      "status_completed"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "DEMO_003",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "DEMO_006",
+    "item_id": "TASK_0012",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "DEMO_007",
+    "item_id": "EVENT_0006",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "deadline_within_three_days"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "DEMO_008",
+    "item_id": "TASK_0134",
+    "priority": "medium",
+    "reason": "The item is cancelled; the state signal overrides active-work urgency.",
+    "signals": [
+      "status_cancelled"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "DEMO_010",
+    "item_id": "TASK_0148",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "DEMO_011",
+    "item_id": "EVENT_0149",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline",
+      "scheduled_event"
+    ],
+    "confidence": 0.96
+  },
+  {
+    "message_id": "DEMO_016",
+    "item_id": "TASK_0010",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "response_required",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "DEMO_017",
+    "item_id": "EVENT_0006",
+    "priority": "medium",
+    "reason": "The message contains uncertainty, so the priority is retained with reduced confidence.",
+    "signals": [
+      "response_required",
+      "uncertain_status_or_deadline"
+    ],
+    "confidence": 0.68
+  },
+  {
+    "message_id": "DEMO_020",
+    "item_id": "TASK_0013",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [
+      "future_deadline"
+    ],
+    "confidence": 0.82
+  },
+  {
+    "message_id": "DEMO_021",
+    "item_id": "TASK_0014",
+    "priority": "medium",
+    "reason": "Priority combines deadline proximity, urgency, response requirement, category, and sensitivity signals.",
+    "signals": [],
+    "confidence": 0.82
+  }
+]

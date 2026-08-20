@@ -1,0 +1,9 @@
+{
+  "messages_processed": 1104,
+  "l1_messages": 900,
+  "l2_messages": 180,
+  "demo_messages": 24,
+  "groups": 149,
+  "priority_decisions": 538,
+  "sensitive_findings": 124
+}
